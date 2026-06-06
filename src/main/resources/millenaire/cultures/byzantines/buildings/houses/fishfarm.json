@@ -1,0 +1,126 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "fishfarm",
+  "category": "houses",
+  "native_name": "Psarokálybo",
+  "min_distance": 0.6,
+  "male": [
+    "fisherman_byzantine"
+  ],
+  "female": [
+    "wife_byzantine"
+  ],
+  "tags": [
+    "fishingspot",
+    "oven",
+    "snailsfarm",
+    "squids"
+  ],
+  "icon": "minecraft:cod",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -5,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 20,
+            "height": 9,
+            "depth": 23
+          },
+          "priority_move_in": 20,
+          "tags": [
+            "fishingspot",
+            "oven"
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 20,
+            "height": 9,
+            "depth": 23
+          },
+          "priority": 400,
+          "tags": [
+            "fishingspot",
+            "oven"
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 20,
+            "height": 14,
+            "depth": 23
+          },
+          "priority": 400,
+          "tags": [
+            "fishingspot",
+            "oven",
+            "snailsfarm"
+          ]
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 20,
+            "height": 14,
+            "depth": 23
+          },
+          "priority": 200,
+          "native_name": "Ychthiokalliérgia",
+          "path_level": 1,
+          "tags": [
+            "fishingspot",
+            "oven",
+            "snailsfarm",
+            "squids"
+          ],
+          "infoAnimalSpawns": [
+            {
+              "entity": "squid"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 20,
+            "height": 14,
+            "depth": 23
+          },
+          "priority": 150,
+          "tags": [
+            "fishingspot",
+            "oven",
+            "snailsfarm",
+            "squids"
+          ],
+          "infoAnimalSpawns": [
+            {
+              "entity": "squid"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "footprint": {
+            "width": 20,
+            "height": 15,
+            "depth": 23
+          },
+          "tags": [
+            "fishingspot",
+            "oven",
+            "snailsfarm",
+            "squids"
+          ]
+        }
+      ]
+    }
+  ]
+}

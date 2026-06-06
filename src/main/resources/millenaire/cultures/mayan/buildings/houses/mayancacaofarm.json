@@ -1,0 +1,115 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "mayancacaofarm",
+  "category": "houses",
+  "native_name": "Ka'kau' Makan",
+  "shop": "mayancocoa",
+  "male": [
+    "cocoafarmer"
+  ],
+  "female": [
+    "peasantwife"
+  ],
+  "tags": [
+    "cacaofarm",
+    "nopaths"
+  ],
+  "icon": "minecraft:cocoa_beans",
+  "building_orientation": 1,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "cacaofarm",
+        "nopaths"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 13,
+            "height": 6,
+            "depth": 10
+          },
+          "priority": 800
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 13,
+            "height": 6,
+            "depth": 10
+          },
+          "priority": 80
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 13,
+            "height": 6,
+            "depth": 10
+          },
+          "priority": 75
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 13,
+            "height": 6,
+            "depth": 10
+          },
+          "priority": 70,
+          "path_level": 1
+        }
+      ]
+    },
+    {
+      "variant": "b",
+      "ground_level": -1,
+      "tags": [
+        "cacaofarm",
+        "nopaths"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 6,
+            "depth": 10
+          },
+          "priority": 800
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 10,
+            "height": 6,
+            "depth": 10
+          },
+          "priority": 80
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 10,
+            "height": 6,
+            "depth": 10
+          },
+          "priority": 75
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 10,
+            "height": 6,
+            "depth": 10
+          },
+          "priority": 70,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "well",
+  "category": "houses",
+  "native_name": "Kuyu",
+  "tags": [
+    "pathnode",
+    "patrol",
+    "leisure"
+  ],
+  "icon": "minecraft:water_bucket",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "far_from_tags": [
+    "pathnode,30"
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -7,
+      "tags": [
+        "pathnode",
+        "patrol",
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 8,
+            "height": 10,
+            "depth": 8
+          }
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 8,
+            "height": 11,
+            "depth": 8
+          }
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 8,
+            "height": 11,
+            "depth": 8
+          },
+          "priority": 95,
+          "path_level": 1
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 8,
+            "height": 12,
+            "depth": 8
+          },
+          "priority": 90,
+          "path_level": 2
+        }
+      ]
+    }
+  ]
+}

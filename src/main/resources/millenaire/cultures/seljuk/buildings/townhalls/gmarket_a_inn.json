@@ -1,0 +1,38 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "gmarket_a_inn",
+  "category": "townhalls",
+  "is_sub_building": true,
+  "is_town_hall": false,
+  "native_name": "gmarket_a_inn",
+  "max_count": 0,
+  "male": [
+    "turk_localmerchant"
+  ],
+  "tags": [
+    "inn"
+  ],
+  "icon": "bed_red",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "inn"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 40,
+            "height": 3,
+            "depth": 40
+          },
+          "priority": 1000,
+          "signs": "1,0"
+        }
+      ]
+    }
+  ]
+}

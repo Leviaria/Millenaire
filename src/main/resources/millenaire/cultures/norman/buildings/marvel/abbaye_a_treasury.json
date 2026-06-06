@@ -1,0 +1,33 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "abbaye_a_treasury",
+  "category": "marvel",
+  "is_sub_building": true,
+  "native_name": "Trésor de l'église",
+  "max_count": 0,
+  "icon": "minecraft:gold_ingot",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 48,
+            "height": 53,
+            "depth": 112
+          },
+          "priority": 50,
+          "parent_tags": [
+            "208"
+          ],
+          "required_parent_tags": [
+            "level_6"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "marvel_norman_1_picklocation_0_description": "$name, har du hört de inspirerande nyheterna? En stor arkitekt från Östfrankernas land, den ryktbare Nicolas de Weilbourg, har rest runt till närliggande byar för att samla stöd för bygget av en stor katedral, ett monument över vår tro i detta nya och främmande land! Han är ingen normand, men han har lärt sig mycket om vår arkitektur sedan han kom till Normandie för att söka arbete värdigt sina talanger.<ret><ret>Närliggande herrar och jag har debatterat var detta underverk ska byggas - de tycks inte kunna inse att $startvillager_villagename$ är den enda platsen värdig ett sådant monument. Men kanske kan du hjälpa oss att bryta detta dödläge och spana ut en lämplig plats som godtas av alla parter?",
+  "marvel_norman_1_picklocation_0_description_refuse": "Detta bedrövar mig djupt.",
+  "marvel_norman_1_picklocation_0_description_success": "Stort tack, $name. Du kommer att behöva en \"tillkallelsestav\" - vi kan sälja en till dig om du ännu inte äger denna mäktiga relik. När du har funnit en lämplig plats, fjärran från befintliga bosättningar och med rikligt med fritt utrymme, använd den där för att markera den valda platsen och kom sedan tillbaka till mig.",
+  "marvel_norman_1_picklocation_0_label": "En gudomlig vision",
+  "marvel_norman_2_generate_0_description": "Ah, $name! Är du nöjd med platsen du har valt? Jag är otålig att få se den store Nicolas arbeta!",
+  "marvel_norman_2_generate_0_description_refuse": "Du har rätt, detta är inget beslut att ta lättvindigt. Kom tillbaka när du är säker.",
+  "marvel_norman_2_generate_0_description_success": "Detta är förvisso en utmärkt plats. Jag är säker på att mästaren snart vill börja arbeta.",
+  "marvel_norman_2_generate_0_label": "Ett gott val",
+  "marvel_norman_3_searchhelp_0_description": "$name, jag är hedrad att äntligen få möta dig. Platsen du valde är en inspirerad plats!<ret><ret>Får jag be dig om ytterligare en tjänst? Vi behöver alltid fler bidrag till underverket. Ju fler byar som åtar sig att hjälpa oss, desto snabbare samlar vi in resurser och färdigställer detta stora verk - som du kan se i vår \"donations\"-panel.<ret><ret>Skulle du vilja ta en pilgrimsstav och bege dig ut till varje normandisk by du kan finna och sprida nyheten om vårt arbete?",
+  "marvel_norman_3_searchhelp_0_description_refuse": "Du är ingen trons man, $name.",
+  "marvel_norman_3_searchhelp_0_description_success": "Sök upp ledaren i varje by - de vill säkert gärna göra sin plikt mot Gud och mig.",
+  "marvel_norman_3_searchhelp_0_label": "Förfrågan om hjälp",
+  "marvel_norman_4_gethelp_0_description": "Välkommen, $name!<ret><ret>Vi har hört nyheter om att en stor katedral reses av en ryktbar arkitekt - har du några nyheter om detta?",
+  "marvel_norman_4_gethelp_0_description_refuse": "Tråkigt.",
+  "marvel_norman_4_gethelp_0_description_success": "Underbart! Vilket imponerande verk! $startvillager_villagename$ kommer att vara hedrad att bidra till det. Var förvissad om att vi från och med nu skickar regelbundna bidrag till detta stora verk.",
+  "marvel_norman_4_gethelp_0_label": "Svar på ropet",
+  "marvel_norman_5_return_0_description": "$name, vi har fått besked om att donationerna borde anlända snart! Detta kommer kraftigt att öka hastigheten med vilken vi kan bygga denna stora katedral. Jag kan inte tacka dig nog!",
+  "marvel_norman_5_return_0_description_refuse": "Jag bad inte om något annat!",
+  "marvel_norman_5_return_0_description_success": "Tack än en gång!",
+  "marvel_norman_5_return_0_label": "Rapportera till arkitekten"
+}

@@ -1,0 +1,34 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "pilgrimhall",
+  "category": "marvel",
+  "native_name": "Dortoir des pélerins",
+  "max_count": 0,
+  "icon": "millenaire:straw_bed",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 9,
+            "height": 8,
+            "depth": 13
+          },
+          "priority": 10000
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 9,
+            "height": 10,
+            "depth": 13
+          }
+        }
+      ]
+    }
+  ]
+}

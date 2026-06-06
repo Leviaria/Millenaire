@@ -1,0 +1,111 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "thmosque",
+  "category": "townhalls",
+  "is_town_hall": true,
+  "native_name": "Camii",
+  "shop": "townhall",
+  "max_count": 0,
+  "male": [
+    "turk_hoca"
+  ],
+  "female": [
+    "turk_hocaswife"
+  ],
+  "starting_sub_buildings": [
+    "thmosque_a_femaleside",
+    "thmosque_a_maleside",
+    "thmosque_a_inn"
+  ],
+  "icon": "minecraft:book",
+  "building_orientation": 2,
+  "fixed_orientation": "east",
+  "area_to_clear": 4,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -6,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 20,
+            "height": 21,
+            "depth": 17
+          },
+          "priority": 300,
+          "signs": "2,1,3,5,7,8,6,4,0",
+          "village_tags": [
+            "mosque"
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 20,
+            "height": 24,
+            "depth": 17
+          },
+          "priority": 200,
+          "path_level": 1,
+          "village_tags": [
+            "mosque"
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 20,
+            "height": 25,
+            "depth": 17
+          },
+          "priority": 175,
+          "village_tags": [
+            "mosque"
+          ]
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 20,
+            "height": 25,
+            "depth": 17
+          },
+          "priority": 170,
+          "sub_buildings": [
+            "thmosque_a_archive"
+          ],
+          "village_tags": [
+            "mosque"
+          ]
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 20,
+            "height": 25,
+            "depth": 17
+          },
+          "priority": 125,
+          "rebuild_path": true,
+          "village_tags": [
+            "mosque"
+          ]
+        },
+        {
+          "level": 5,
+          "footprint": {
+            "width": 20,
+            "height": 25,
+            "depth": 17
+          },
+          "priority": 90,
+          "path_level": 2,
+          "village_tags": [
+            "mosque"
+          ]
+        }
+      ]
+    }
+  ]
+}

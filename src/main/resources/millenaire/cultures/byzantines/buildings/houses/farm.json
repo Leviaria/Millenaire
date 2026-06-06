@@ -1,0 +1,84 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "farm",
+  "category": "houses",
+  "native_name": "Agrós",
+  "max_count": 2,
+  "min_distance": 0.6,
+  "male": [
+    "farmiller_byzantine"
+  ],
+  "female": [
+    "farmiller_wife_byzantine"
+  ],
+  "tags": [
+    "farm"
+  ],
+  "icon": "minecraft:iron_hoe",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "farm"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 20,
+            "height": 7,
+            "depth": 20
+          }
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 20,
+            "height": 7,
+            "depth": 20
+          },
+          "priority": 400
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 20,
+            "height": 7,
+            "depth": 20
+          },
+          "priority": 400
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 20,
+            "height": 9,
+            "depth": 20
+          },
+          "priority": 200,
+          "path_level": 1
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 20,
+            "height": 9,
+            "depth": 20
+          },
+          "priority": 150
+        },
+        {
+          "level": 5,
+          "footprint": {
+            "width": 20,
+            "height": 9,
+            "depth": 20
+          }
+        }
+      ]
+    }
+  ]
+}

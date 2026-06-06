@@ -1,0 +1,29 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "lighthouse",
+  "category": "lone",
+  "native_name": "Pharos",
+  "shop": "lonetower",
+  "male": [
+    "keeper_byzantine"
+  ],
+  "icon": "torch",
+  "building_orientation": 0,
+  "area_to_clear": 7,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 9,
+            "height": 22,
+            "depth": 12
+          }
+        }
+      ]
+    }
+  ]
+}

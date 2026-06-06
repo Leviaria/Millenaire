@@ -1,0 +1,143 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "peasanthouse",
+  "category": "houses",
+  "native_name": "Köylü Evi",
+  "male": [
+    "turk_peasant"
+  ],
+  "female": [
+    "turk_peasantwife"
+  ],
+  "icon": "bed_red",
+  "building_orientation": 3,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 11,
+            "height": 6,
+            "depth": 11
+          }
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 11,
+            "height": 6,
+            "depth": 11
+          },
+          "priority": 50
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 11
+          },
+          "priority": 35,
+          "path_level": 1
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 11
+          },
+          "priority": 30
+        }
+      ]
+    },
+    {
+      "variant": "b",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 11,
+            "height": 6,
+            "depth": 11
+          }
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 11,
+            "height": 6,
+            "depth": 11
+          },
+          "priority": 50
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 11
+          },
+          "priority": 35,
+          "path_level": 1
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 11
+          },
+          "priority": 30
+        }
+      ]
+    },
+    {
+      "variant": "c",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 11,
+            "height": 6,
+            "depth": 11
+          }
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 11,
+            "height": 6,
+            "depth": 11
+          },
+          "priority": 50
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 11
+          },
+          "priority": 35,
+          "path_level": 1
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 11
+          },
+          "priority": 30
+        }
+      ]
+    }
+  ]
+}

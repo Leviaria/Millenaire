@@ -1,0 +1,61 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "lonesheepfarm",
+  "category": "lone",
+  "native_name": "Apomonomeno Boske Probaton",
+  "shop": "lonesheep",
+  "male": [
+    "loneshepherd_byzantine"
+  ],
+  "tags": [
+    "sheeps"
+  ],
+  "icon": "minecraft:white_wool",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "sheeps"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 19,
+            "height": 6,
+            "depth": 12
+          },
+          "infoAnimalSpawns": [
+            {
+              "entity": "sheep"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "b",
+      "ground_level": -1,
+      "tags": [
+        "sheeps"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 19,
+            "height": 6,
+            "depth": 12
+          },
+          "infoAnimalSpawns": [
+            {
+              "entity": "sheep"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

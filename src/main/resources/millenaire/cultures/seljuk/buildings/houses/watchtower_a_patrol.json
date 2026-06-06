@@ -1,0 +1,33 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "watchtower_a_patrol",
+  "category": "houses",
+  "is_sub_building": true,
+  "native_name": "Devriye",
+  "max_count": 0,
+  "tags": [
+    "patrol"
+  ],
+  "icon": "millenaire:seljuk_scimitar",
+  "building_orientation": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "patrol"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 2,
+            "depth": 10
+          },
+          "priority": 1000
+        }
+      ]
+    }
+  ]
+}

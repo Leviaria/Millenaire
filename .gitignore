@@ -1,0 +1,11 @@
+.gradle/
+build/
+out/
+src/generated/
+.classpath
+.settings/
+.idea/
+*.iml
+run/
+*.log
+_decompiled_out/

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "millenaire:block/byzantine_tiles_top",
+    "east": "millenaire:block/byzantine_tiles_top",
+    "north": "millenaire:block/byzantine_tiles_side",
+    "particle": "millenaire:block/byzantine_tiles_top",
+    "south": "millenaire:block/byzantine_tiles_side",
+    "up": "millenaire:block/byzantine_tiles_top",
+    "west": "millenaire:block/byzantine_tiles_top"
+  }
+}

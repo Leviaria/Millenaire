@@ -1,0 +1,114 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "japanesefort",
+  "category": "townhalls",
+  "is_town_hall": true,
+  "native_name": "Bousai",
+  "shop": "japanesetownhall",
+  "max_count": 0,
+  "male": [
+    "samuraigeneral"
+  ],
+  "female": [
+    "bravewoman"
+  ],
+  "tags": [
+    "oven",
+    "leisure"
+  ],
+  "icon": "millenaire:japanesebluehelmet",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "tags": [
+        "oven",
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 37,
+            "height": 10,
+            "depth": 37
+          },
+          "ground_level": -1,
+          "priority": 600,
+          "signs": "0,5,3,1,2,4,6,8,7"
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 37,
+            "height": 12,
+            "depth": 37
+          },
+          "ground_level": -3,
+          "priority": 600
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 37,
+            "height": 12,
+            "depth": 37
+          },
+          "ground_level": -3,
+          "priority": 580
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 37,
+            "height": 12,
+            "depth": 37
+          },
+          "ground_level": -3,
+          "priority": 560
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 37,
+            "height": 17,
+            "depth": 37
+          },
+          "ground_level": -3,
+          "priority": 540
+        },
+        {
+          "level": 5,
+          "footprint": {
+            "width": 37,
+            "height": 17,
+            "depth": 37
+          },
+          "ground_level": -3,
+          "priority": 520
+        },
+        {
+          "level": 6,
+          "footprint": {
+            "width": 37,
+            "height": 17,
+            "depth": 37
+          },
+          "ground_level": -3,
+          "priority": 500,
+          "rebuild_path": true
+        },
+        {
+          "level": 7,
+          "footprint": {
+            "width": 37,
+            "height": 17,
+            "depth": 37
+          },
+          "ground_level": -3,
+          "priority": 480
+        }
+      ]
+    }
+  ]
+}

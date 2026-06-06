@@ -1,0 +1,101 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "pistachiotrees",
+  "category": "houses",
+  "native_name": "Fıstık Ağaçları",
+  "max_count": 2,
+  "tags": [
+    "lumbermanorchard",
+    "pistachios",
+    "nopaths",
+    "leisure",
+    "patrol"
+  ],
+  "icon": "millenaire:pistachio_tree_sapling",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "lumbermanorchard",
+        "pistachios",
+        "nopaths",
+        "leisure",
+        "patrol"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 16,
+            "height": 3,
+            "depth": 9
+          },
+          "priority": 1000,
+          "abstracted_production": [
+            "pistachios,64"
+          ],
+          "infoTreeSpawns": [
+            {
+              "sapling": "pistachio"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 16,
+            "height": 3,
+            "depth": 9
+          },
+          "priority": 150,
+          "abstracted_production": [
+            "pistachios,64"
+          ],
+          "infoTreeSpawns": [
+            {
+              "sapling": "pistachio"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 16,
+            "height": 3,
+            "depth": 9
+          },
+          "priority": 95,
+          "path_level": 1,
+          "abstracted_production": [
+            "pistachios,64"
+          ],
+          "infoTreeSpawns": [
+            {
+              "sapling": "pistachio"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 16,
+            "height": 3,
+            "depth": 9
+          },
+          "priority": 90,
+          "abstracted_production": [
+            "pistachios,64"
+          ],
+          "infoTreeSpawns": [
+            {
+              "sapling": "pistachio"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

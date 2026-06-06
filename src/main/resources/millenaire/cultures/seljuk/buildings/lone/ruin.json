@@ -1,0 +1,25 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "ruin",
+  "category": "lone",
+  "is_town_hall": true,
+  "native_name": "Harabe",
+  "icon": "minecraft:sand",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 4,
+            "depth": 10
+          }
+        }
+      ]
+    }
+  ]
+}

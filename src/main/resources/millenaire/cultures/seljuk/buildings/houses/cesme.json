@@ -1,0 +1,34 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "cesme",
+  "category": "houses",
+  "native_name": "Çeşme",
+  "tags": [
+    "leisure"
+  ],
+  "icon": "minecraft:water_bucket",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "far_from_tags": [
+    "leisure,40"
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -2,
+      "tags": [
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 7,
+            "height": 7,
+            "depth": 7
+          }
+        }
+      ]
+    }
+  ]
+}

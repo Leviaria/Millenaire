@@ -1,0 +1,42 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "borderpost",
+  "category": "walls",
+  "is_border_building": true,
+  "native_name": "Akrolíthos",
+  "max_count": 0,
+  "tags": [
+    "borderpostsign"
+  ],
+  "icon": "minecraft:white_banner",
+  "building_orientation": 0,
+  "area_to_clear": 1,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "borderpostsign"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 1,
+            "height": 4,
+            "depth": 3
+          }
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 1,
+            "height": 4,
+            "depth": 3
+          },
+          "priority": 10
+        }
+      ]
+    }
+  ]
+}

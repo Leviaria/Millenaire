@@ -1,0 +1,128 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "japanesekitchen",
+  "category": "houses",
+  "native_name": "Daidokoro",
+  "shop": "kitchen",
+  "tags": [
+    "kitchen",
+    "oven"
+  ],
+  "icon": "millenaire:udon",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "kitchen",
+        "oven"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 12,
+            "height": 8,
+            "depth": 8
+          },
+          "priority": 800,
+          "path_level": 1
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 12,
+            "height": 8,
+            "depth": 8
+          },
+          "priority": 80
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 12,
+            "height": 8,
+            "depth": 8
+          },
+          "priority": 75
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 12,
+            "height": 8,
+            "depth": 8
+          },
+          "priority": 70
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 12,
+            "height": 8,
+            "depth": 8
+          },
+          "priority": 65,
+          "path_level": 2
+        }
+      ]
+    },
+    {
+      "variant": "b",
+      "ground_level": -1,
+      "tags": [
+        "oven"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 12,
+            "height": 8,
+            "depth": 9
+          },
+          "priority": 800,
+          "path_level": 1
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 12,
+            "height": 8,
+            "depth": 9
+          },
+          "priority": 80
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 12,
+            "height": 8,
+            "depth": 9
+          },
+          "priority": 75
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 12,
+            "height": 8,
+            "depth": 9
+          },
+          "priority": 70,
+          "path_level": 2
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 12,
+            "height": 8,
+            "depth": 9
+          },
+          "priority": 65
+        }
+      ]
+    }
+  ]
+}

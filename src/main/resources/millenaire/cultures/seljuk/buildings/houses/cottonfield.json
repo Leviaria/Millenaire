@@ -1,0 +1,49 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "cottonfield",
+  "category": "houses",
+  "native_name": "Pamuk Tarlası",
+  "max_count": 2,
+  "tags": [
+    "cottonfield",
+    "nopaths"
+  ],
+  "icon": "millenaire:cotton",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "cottonfield",
+        "nopaths"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 11,
+            "height": 3,
+            "depth": 11
+          },
+          "priority": 450,
+          "infoSoils": [
+            {
+              "crop": "cotton"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 11,
+            "height": 3,
+            "depth": 11
+          },
+          "priority": 80
+        }
+      ]
+    }
+  ]
+}

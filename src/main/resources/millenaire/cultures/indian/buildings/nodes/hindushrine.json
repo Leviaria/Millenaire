@@ -1,0 +1,55 @@
+{
+  "culture": "millenaire:indian",
+  "building_id": "hindushrine",
+  "category": "nodes",
+  "native_name": "Choti Mandir",
+  "tags": [
+    "pathnode",
+    "leisure"
+  ],
+  "icon": "millenaire:wall_indian_statue",
+  "building_orientation": 2,
+  "area_to_clear": 4,
+  "far_from_tags": [
+    "pathnode,30"
+  ],
+  "random_brick_colours": {
+    "white": [
+      {
+        "color": "white",
+        "weight": 50
+      }
+    ]
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "pathnode",
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 6,
+            "height": 5,
+            "depth": 3
+          },
+          "priority": 700
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 6,
+            "height": 5,
+            "depth": 3
+          },
+          "priority": 70,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

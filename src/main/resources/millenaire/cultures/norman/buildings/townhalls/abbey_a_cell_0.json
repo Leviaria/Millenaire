@@ -1,0 +1,31 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "abbey_a_cell_0",
+  "category": "townhalls",
+  "is_sub_building": true,
+  "is_town_hall": false,
+  "native_name": "Cellule de moine",
+  "max_count": 0,
+  "male": [
+    "monk"
+  ],
+  "icon": "minecraft:book",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 32,
+            "height": 2,
+            "depth": 32
+          },
+          "priority": 5000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "barracks_a_bed0",
+  "category": "houses",
+  "is_sub_building": true,
+  "native_name": "Asker Odasi",
+  "max_count": 0,
+  "male": [
+    "turk_soldier"
+  ],
+  "icon": "millenaire:seljuk_scimitar",
+  "building_orientation": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 20,
+            "height": 3,
+            "depth": 20
+          },
+          "priority": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "questguardtower",
+  "category": "lone",
+  "native_name": "Cha'an Ka'nal",
+  "male": [
+    "questkingscout",
+    "questkingscout"
+  ],
+  "tags": [
+    "nopaths"
+  ],
+  "icon": "millenaire:mayan_mace",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "nopaths"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 6,
+            "height": 9,
+            "depth": 6
+          }
+        }
+      ]
+    }
+  ]
+}

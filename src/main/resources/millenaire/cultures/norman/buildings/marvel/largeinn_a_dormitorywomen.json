@@ -1,0 +1,29 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "largeinn_a_dormitorywomen",
+  "category": "marvel",
+  "is_sub_building": true,
+  "native_name": "Dortoir des femmes",
+  "max_count": 0,
+  "icon": "millenaire:straw_bed",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -3,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 28,
+            "height": 18,
+            "depth": 32
+          },
+          "required_parent_tags": [
+            "1"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "culture": "millenaire:indian",
+  "building_id": "inn",
+  "converter_skip": true,
+  "category": "houses",
+  "native_name": "Saraay",
+  "male": [
+    "merchant"
+  ],
+  "tags": [
+    "inn",
+    "leisure"
+  ],
+  "icon": "bed_red",
+  "area_to_clear": 4,
+  "far_from_tags": [
+    "leisure,30"
+  ],
+  "building_orientation": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "inn",
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 7,
+            "depth": 10
+          },
+          "priority": 600,
+          "signs": "1,0"
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 10,
+            "height": 8,
+            "depth": 10
+          },
+          "priority": 60,
+          "path_level": 1
+        }
+      ],
+      "building_orientation": 2
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "full_wall_corner",
+  "category": "walls",
+  "is_wall_segment": true,
+  "native_name": "Tour d'angle",
+  "max_count": 0,
+  "tags": [
+    "wall_level_0",
+    "patrol",
+    "wall_level_1",
+    "wall_level_2",
+    "no_upgrade_till_wall_initialized"
+  ],
+  "icon": "minecraft:stone",
+  "building_orientation": 0,
+  "area_to_clear_length_before": 0,
+  "area_to_clear_length_after": 0,
+  "area_to_clear_width_before": 0,
+  "area_to_clear_width_after": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -5,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 6,
+            "height": 11,
+            "depth": 6
+          },
+          "tags": [
+            "wall_level_0",
+            "patrol"
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 6,
+            "height": 15,
+            "depth": 6
+          },
+          "priority": 1000,
+          "clear_tags": [
+            "wall_level_0"
+          ],
+          "tags": [
+            "wall_level_0",
+            "patrol",
+            "wall_level_1"
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 6,
+            "height": 19,
+            "depth": 6
+          },
+          "priority": 1000,
+          "clear_tags": [
+            "wall_level_1"
+          ],
+          "tags": [
+            "wall_level_0",
+            "patrol",
+            "wall_level_1",
+            "wall_level_2",
+            "no_upgrade_till_wall_initialized"
+          ]
+        }
+      ]
+    }
+  ]
+}

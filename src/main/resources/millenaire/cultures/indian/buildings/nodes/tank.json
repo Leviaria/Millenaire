@@ -1,0 +1,37 @@
+{
+  "culture": "millenaire:indian",
+  "building_id": "tank",
+  "category": "nodes",
+  "native_name": "Baoli",
+  "max_count": 0,
+  "tags": [
+    "pathnode"
+  ],
+  "icon": "minecraft:sandstone",
+  "building_orientation": 2,
+  "area_to_clear": 4,
+  "far_from_tags": [
+    "pathnode,30"
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -12,
+      "tags": [
+        "pathnode"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 15,
+            "height": 13,
+            "depth": 15
+          },
+          "priority": 1000,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "feloncastle",
+  "category": "lone",
+  "native_name": "Château félon",
+  "male": [
+    "felonbaron",
+    "felonsoldier",
+    "felonsoldier",
+    "felonsoldier",
+    "felonsoldier"
+  ],
+  "icon": "millenaire:norman_sword",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 17,
+            "height": 12,
+            "depth": 24
+          }
+        }
+      ]
+    }
+  ]
+}

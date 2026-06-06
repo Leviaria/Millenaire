@@ -1,0 +1,14 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "hotspringsinn_a_kitchen",
+  "category": "lone",
+  "is_sub_building": true,
+  "native_name": "Onsenmachi",
+  "max_count": 0,
+  "female": [
+    "innservant"
+  ],
+  "icon": "millenaire:udon",
+  "building_orientation": 0,
+  "variants": []
+}

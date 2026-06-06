@@ -1,0 +1,60 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "lonemonastery_field",
+  "category": "lone",
+  "is_sub_building": true,
+  "native_name": "Choráfi",
+  "shop": "bakery",
+  "tags": [
+    "bakery",
+    "wheat"
+  ],
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "bakery",
+        "wheat"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 26,
+            "height": 12,
+            "depth": 26
+          },
+          "infoSoils": [
+            {
+              "crop": "wheat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "b",
+      "ground_level": -1,
+      "tags": [
+        "carrot"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 26,
+            "height": 12,
+            "depth": 26
+          },
+          "infoSoils": [
+            {
+              "crop": "carrot"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

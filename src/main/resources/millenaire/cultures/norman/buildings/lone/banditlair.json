@@ -1,0 +1,75 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "banditlair",
+  "category": "lone",
+  "native_name": "Repère de bandits",
+  "max_count": 0,
+  "male": [
+    "bandit",
+    "bandit",
+    "bandit"
+  ],
+  "icon": "millenaire:norman_sword",
+  "building_orientation": 0,
+  "starting_goods": [
+    {
+      "item": "millenaire:denier",
+      "probability": 1.0,
+      "fixed": 10,
+      "random": 50
+    },
+    {
+      "item": "millenaire:denier_argent",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 3
+    },
+    {
+      "item": "millenaire:norman_sword",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:norman_leggings",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:norman_helmet",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:cider",
+      "probability": 1.0,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "millenaire:calva",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    }
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -6,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 8,
+            "height": 12,
+            "depth": 11
+          },
+          "priority": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "windmill",
+  "category": "uninhabited",
+  "native_name": "Anemómylos",
+  "shop": "bakery",
+  "max_count": 3,
+  "min_distance": 0.6,
+  "tags": [
+    "bakery"
+  ],
+  "icon": "minecraft:bread",
+  "building_orientation": 2,
+  "fixed_orientation": "east",
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "bakery"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 10,
+            "depth": 9
+          },
+          "path_width": 1
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 10,
+            "height": 11,
+            "depth": 9
+          },
+          "priority": 410
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 10,
+            "height": 11,
+            "depth": 9
+          },
+          "priority": 390
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 10,
+            "height": 12,
+            "depth": 9
+          },
+          "priority": 200,
+          "path_level": 2
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 10,
+            "height": 12,
+            "depth": 9
+          }
+        }
+      ]
+    },
+    {
+      "variant": "b",
+      "ground_level": -1,
+      "tags": [
+        "bakery"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 10,
+            "depth": 9
+          },
+          "path_width": 1
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 10,
+            "height": 11,
+            "depth": 9
+          },
+          "priority": 410
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 10,
+            "height": 11,
+            "depth": 9
+          },
+          "priority": 390
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 10,
+            "height": 12,
+            "depth": 9
+          },
+          "priority": 200,
+          "path_level": 2
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 10,
+            "height": 12,
+            "depth": 9
+          }
+        }
+      ]
+    }
+  ]
+}

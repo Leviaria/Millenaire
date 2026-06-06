@@ -1,0 +1,30 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "playerhugefield",
+  "category": "player",
+  "native_name": "Très grand terrain",
+  "max_count": 0,
+  "icon": "fence_oak",
+  "building_orientation": 1,
+  "area_to_clear": 5,
+  "price": 2048,
+  "reputation": 32768,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 18,
+            "height": 4,
+            "depth": 18
+          },
+          "priority": 1000000,
+          "path_level": 2
+        }
+      ]
+    }
+  ]
+}

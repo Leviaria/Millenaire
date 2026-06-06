@@ -1,0 +1,92 @@
+{
+  "toolsaxe": [
+    {"item": "millenaire:norman_axe", "priority": 85},
+    {"item": "minecraft:diamond_axe", "priority": 80},
+    {"item": "millenaire:mayan_axe", "priority": 75},
+    {"item": "millenaire:byzantine_axe", "priority": 72},
+    {"item": "minecraft:iron_axe", "priority": 70},
+    {"item": "minecraft:stone_axe", "priority": 60}
+  ],
+  "toolspickaxe": [
+    {"item": "millenaire:norman_pickaxe", "priority": 65},
+    {"item": "minecraft:diamond_pickaxe", "priority": 60},
+    {"item": "millenaire:mayan_pickaxe", "priority": 57},
+    {"item": "millenaire:byzantine_pickaxe", "priority": 56},
+    {"item": "minecraft:iron_pickaxe", "priority": 55},
+    {"item": "minecraft:stone_pickaxe", "priority": 50}
+  ],
+  "toolshoe": [
+    {"item": "millenaire:norman_hoe", "priority": 45},
+    {"item": "minecraft:diamond_hoe", "priority": 40},
+    {"item": "millenaire:mayan_hoe", "priority": 37},
+    {"item": "millenaire:byzantine_hoe", "priority": 36},
+    {"item": "minecraft:iron_hoe", "priority": 35},
+    {"item": "minecraft:stone_hoe", "priority": 30},
+    {"item": "minecraft:wooden_hoe", "priority": 20}
+  ],
+  "toolsshovel": [
+    {"item": "millenaire:norman_shovel", "priority": 31},
+    {"item": "minecraft:diamond_shovel", "priority": 30},
+    {"item": "millenaire:mayan_shovel", "priority": 27},
+    {"item": "millenaire:byzantine_shovel", "priority": 26},
+    {"item": "minecraft:iron_shovel", "priority": 25},
+    {"item": "minecraft:stone_shovel", "priority": 20},
+    {"item": "minecraft:wooden_shovel", "priority": 10}
+  ],
+  "toolssword": [
+    {"item": "millenaire:norman_sword", "priority": 100},
+    {"item": "minecraft:diamond_sword", "priority": 90},
+    {"item": "millenaire:mayan_mace", "priority": 85},
+    {"item": "minecraft:iron_sword", "priority": 80},
+    {"item": "minecraft:stone_sword", "priority": 70}
+  ],
+  "armourshelmet": [
+    {"item": "millenaire:norman_helmet", "priority": 100},
+    {"item": "millenaire:seljuk_helmet", "priority": 100},
+    {"item": "minecraft:diamond_helmet", "priority": 85},
+    {"item": "minecraft:iron_helmet", "priority": 70},
+    {"item": "minecraft:chainmail_helmet", "priority": 60},
+    {"item": "millenaire:seljuk_turban", "priority": 50},
+    {"item": "minecraft:golden_helmet", "priority": 50},
+    {"item": "minecraft:leather_helmet", "priority": 40}
+  ],
+  "armourschestplate": [
+    {"item": "millenaire:norman_chestplate", "priority": 100},
+    {"item": "millenaire:seljuk_chestplate", "priority": 100},
+    {"item": "minecraft:diamond_chestplate", "priority": 85},
+    {"item": "minecraft:iron_chestplate", "priority": 70},
+    {"item": "minecraft:chainmail_chestplate", "priority": 60},
+    {"item": "minecraft:golden_chestplate", "priority": 50},
+    {"item": "minecraft:leather_chestplate", "priority": 40}
+  ],
+  "armoursleggings": [
+    {"item": "millenaire:norman_leggings", "priority": 100},
+    {"item": "millenaire:seljuk_leggings", "priority": 100},
+    {"item": "minecraft:diamond_leggings", "priority": 85},
+    {"item": "minecraft:iron_leggings", "priority": 70},
+    {"item": "minecraft:chainmail_leggings", "priority": 60},
+    {"item": "minecraft:golden_leggings", "priority": 50},
+    {"item": "minecraft:leather_leggings", "priority": 40}
+  ],
+  "armoursboots": [
+    {"item": "millenaire:norman_boots", "priority": 100},
+    {"item": "millenaire:seljuk_boots", "priority": 100},
+    {"item": "minecraft:diamond_boots", "priority": 85},
+    {"item": "minecraft:iron_boots", "priority": 70},
+    {"item": "minecraft:chainmail_boots", "priority": 60},
+    {"item": "minecraft:golden_boots", "priority": 50},
+    {"item": "minecraft:leather_boots", "priority": 40}
+  ],
+  "weaponshandtohand": [
+    {"item": "millenaire:norman_sword", "priority": 100},
+    {"item": "millenaire:seljuk_scimitar", "priority": 100},
+    {"item": "minecraft:diamond_sword", "priority": 90},
+    {"item": "minecraft:iron_sword", "priority": 80},
+    {"item": "minecraft:stone_sword", "priority": 70}
+  ],
+  "weaponsranged": [
+    {"item": "millenaire:seljuk_bow", "priority": 100},
+    {"item": "minecraft:crossbow", "priority": 80},
+    {"item": "minecraft:bow", "priority": 60}
+  ]
+}

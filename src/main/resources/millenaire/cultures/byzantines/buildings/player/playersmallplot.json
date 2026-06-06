@@ -1,0 +1,29 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "playersmallplot",
+  "category": "player",
+  "native_name": "Mikró Ktíma",
+  "max_count": 0,
+  "icon": "door_spruce",
+  "building_orientation": 0,
+  "area_to_clear": 3,
+  "price": 128,
+  "reputation": 4096,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 5,
+            "height": 3,
+            "depth": 8
+          },
+          "priority": 1000000
+        }
+      ]
+    }
+  ]
+}

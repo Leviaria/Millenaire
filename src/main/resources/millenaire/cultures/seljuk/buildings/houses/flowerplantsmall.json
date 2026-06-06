@@ -1,0 +1,41 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "flowerplantsmall",
+  "category": "houses",
+  "native_name": "Kücük Çiçek bahçesi",
+  "max_count": 2,
+  "tags": [
+    "garden",
+    "leisure",
+    "flowerfield"
+  ],
+  "icon": "minecraft:poppy",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "garden",
+        "leisure",
+        "flowerfield"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 5,
+            "height": 3,
+            "depth": 10
+          },
+          "infoSoils": [
+            {
+              "crop": "flower"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

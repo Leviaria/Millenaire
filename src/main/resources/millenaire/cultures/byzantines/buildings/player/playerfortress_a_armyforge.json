@@ -1,0 +1,66 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "playerfortress_a_armyforge",
+  "category": "player",
+  "is_sub_building": true,
+  "native_name": "Hóplosydirourgeíon",
+  "shop": "armyforge",
+  "max_count": 0,
+  "male": [
+    "armysmith_byzantine"
+  ],
+  "tags": [
+    "armoury",
+    "forge"
+  ],
+  "icon": "anvil",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -4,
+      "tags": [
+        "armoury",
+        "forge"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 41,
+            "height": 17,
+            "depth": 40
+          },
+          "priority": 400,
+          "parent_tags": [
+            "armyforge"
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 41,
+            "height": 17,
+            "depth": 40
+          },
+          "priority": 200,
+          "parent_tags": [
+            "armyforge"
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 41,
+            "height": 17,
+            "depth": 40
+          },
+          "priority": 150,
+          "parent_tags": [
+            "armyforge"
+          ]
+        }
+      ]
+    }
+  ]
+}

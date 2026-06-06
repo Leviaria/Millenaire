@@ -1,0 +1,26 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "questpyramid_pit",
+  "category": "lone",
+  "is_sub_building": true,
+  "native_name": "Keban Muul",
+  "max_count": 0,
+  "icon": "millenaire:mayan_mace",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -30,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 38,
+            "height": 46,
+            "depth": 38
+          }
+        }
+      ]
+    }
+  ]
+}

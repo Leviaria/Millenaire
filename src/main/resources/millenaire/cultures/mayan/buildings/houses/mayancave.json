@@ -1,0 +1,27 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "mayancave",
+  "category": "houses",
+  "native_name": "Ch'en",
+  "max_count": 0,
+  "icon": "minecraft:dirt",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -7,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 8,
+            "height": 11,
+            "depth": 8
+          },
+          "priority": 400,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

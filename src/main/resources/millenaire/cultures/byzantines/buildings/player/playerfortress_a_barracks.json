@@ -1,0 +1,71 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "playerfortress_a_barracks",
+  "category": "player",
+  "is_sub_building": true,
+  "native_name": "Stratónas",
+  "max_count": 0,
+  "male": [
+    "playersoldier_byzantine"
+  ],
+  "icon": "millenaire:byzantine_helmet",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -4,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 41,
+            "height": 15,
+            "depth": 40
+          },
+          "priority": 400
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 41,
+            "height": 17,
+            "depth": 40
+          },
+          "priority": 400,
+          "required_parent_tags": [
+            "wallcomplete"
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 41,
+            "height": 17,
+            "depth": 40
+          },
+          "priority": 250,
+          "parent_tags": [
+            "barrackscomplete"
+          ],
+          "required_parent_tags": [
+            "wallcomplete"
+          ]
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 41,
+            "height": 17,
+            "depth": 40
+          },
+          "parent_tags": [
+            "barrackscomplete"
+          ],
+          "required_parent_tags": [
+            "wallcomplete"
+          ]
+        }
+      ]
+    }
+  ]
+}

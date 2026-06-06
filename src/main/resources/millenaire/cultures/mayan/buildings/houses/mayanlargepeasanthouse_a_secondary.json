@@ -1,0 +1,17 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "mayanlargepeasanthouse_a_secondary",
+  "category": "houses",
+  "is_sub_building": true,
+  "native_name": "Hach Noh Nah",
+  "max_count": 0,
+  "male": [
+    "peasant"
+  ],
+  "female": [
+    "peasantwife"
+  ],
+  "icon": "millenaire:mayan_shovel",
+  "building_orientation": 0,
+  "variants": []
+}

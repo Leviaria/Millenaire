@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {"item": "millenaire:mud_brick"},
+  "result": {
+    "id": "millenaire:painted_brick_white"
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

@@ -1,0 +1,37 @@
+{
+  "culture": "millenaire:inuits",
+  "building_id": "bison",
+  "category": "lone",
+  "is_town_hall": true,
+  "native_name": "Kulavak",
+  "max_count": 0,
+  "tags": [
+    "cattle"
+  ],
+  "icon": "minecraft:leather",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "tags": [
+        "cattle"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 1,
+            "depth": 10
+          },
+          "priority": 37,
+          "infoAnimalSpawns": [
+            {
+              "entity": "cow"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

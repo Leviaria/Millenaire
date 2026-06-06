@@ -1,0 +1,37 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "mayanwell",
+  "category": "nodes",
+  "native_name": "Ch’en",
+  "tags": [
+    "pathnode",
+    "leisure"
+  ],
+  "icon": "minecraft:water_bucket",
+  "building_orientation": 0,
+  "far_from_tags": [
+    "pathnode,30"
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -4,
+      "tags": [
+        "pathnode",
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 6,
+            "height": 9,
+            "depth": 6
+          },
+          "priority": 1000,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

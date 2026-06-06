@@ -1,0 +1,25 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "temple",
+  "category": "lone",
+  "is_town_hall": true,
+  "native_name": "Archaíos Naós",
+  "icon": "minecraft:quartz_block",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 18,
+            "height": 10,
+            "depth": 12
+          }
+        }
+      ]
+    }
+  ]
+}

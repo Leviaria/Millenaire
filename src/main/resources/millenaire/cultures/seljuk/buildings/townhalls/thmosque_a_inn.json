@@ -1,0 +1,39 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "thmosque_a_inn",
+  "category": "townhalls",
+  "is_sub_building": true,
+  "is_town_hall": false,
+  "native_name": "Camii Konağı",
+  "max_count": 0,
+  "male": [
+    "turk_localmerchant"
+  ],
+  "tags": [
+    "inn"
+  ],
+  "icon": "bed_red",
+  "building_orientation": 2,
+  "fixed_orientation": "east",
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -6,
+      "tags": [
+        "inn"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 20,
+            "height": 12,
+            "depth": 17
+          },
+          "priority": 1000,
+          "signs": "1,0"
+        }
+      ]
+    }
+  ]
+}

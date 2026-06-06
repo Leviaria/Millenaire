@@ -1,0 +1,28 @@
+{
+  "culture": "millenaire:indian",
+  "building_id": "fort_a_cistern",
+  "category": "townhalls",
+  "is_sub_building": true,
+  "is_town_hall": false,
+  "native_name": "Qila ka Gadh",
+  "max_count": 0,
+  "icon": "minecraft:water_bucket",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -4,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 30,
+            "height": 19,
+            "depth": 40
+          },
+          "priority": 600
+        }
+      ]
+    }
+  ]
+}

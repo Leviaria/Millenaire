@@ -1,0 +1,36 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "mayancalendar",
+  "category": "houses",
+  "native_name": "K'in Pak",
+  "tags": [
+    "nopaths",
+    "leisure"
+  ],
+  "icon": "millenaire:mayan_statue",
+  "building_orientation": 2,
+  "far_from_tags": [
+    "leisure,30"
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "tags": [
+        "nopaths",
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 11,
+            "depth": 13
+          },
+          "priority": 400,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

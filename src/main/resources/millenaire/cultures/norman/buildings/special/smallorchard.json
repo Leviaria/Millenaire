@@ -1,0 +1,49 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "smallorchard",
+  "category": "special",
+  "native_name": "Petit verger",
+  "shop": "orchard",
+  "min_distance": 0.6,
+  "tags": [
+    "lumbermanorchard",
+    "childrenorchard",
+    "cider",
+    "nopaths"
+  ],
+  "icon": "millenaire:apple_tree_sapling",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "lumbermanorchard",
+        "childrenorchard",
+        "cider",
+        "nopaths"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 17,
+            "height": 6,
+            "depth": 12
+          },
+          "priority": 1000,
+          "path_width": 1,
+          "abstracted_production": [
+            "ciderapple,64",
+            "cider,4"
+          ],
+          "infoTreeSpawns": [
+            {
+              "sapling": "apple"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

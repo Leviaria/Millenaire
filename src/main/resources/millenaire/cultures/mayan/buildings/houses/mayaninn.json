@@ -1,0 +1,58 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "mayaninn",
+  "category": "houses",
+  "native_name": "Laak'noh Nah",
+  "male": [
+    "merchant"
+  ],
+  "tags": [
+    "inn",
+    "leisure"
+  ],
+  "icon": "bed_red",
+  "building_orientation": 0,
+  "far_from_tags": [
+    "leisure,30"
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "tags": [
+        "inn",
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 7,
+            "depth": 10
+          },
+          "priority": 600,
+          "signs": "1,0"
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 10,
+            "height": 7,
+            "depth": 10
+          },
+          "priority": 60
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 10,
+            "height": 7,
+            "depth": 10
+          },
+          "priority": 55,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "anomalyone",
+  "category": "lone",
+  "native_name": "Anomalie Une",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 12,
+            "height": 6,
+            "depth": 18
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "japanesehouse",
+  "category": "player",
+  "native_name": "Chiisai Ie",
+  "max_count": 0,
+  "icon": "millenaire:denier",
+  "building_orientation": 2,
+  "price": 4096,
+  "reputation": 4096,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 17,
+            "height": 8,
+            "depth": 21
+          },
+          "priority": 1000000,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

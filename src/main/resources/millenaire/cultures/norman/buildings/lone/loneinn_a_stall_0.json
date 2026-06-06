@@ -1,0 +1,13 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "loneinn_a_stall_0",
+  "category": "lone",
+  "is_sub_building": true,
+  "native_name": "Marché isolée",
+  "tags": [
+    "market"
+  ],
+  "icon": "bed_red",
+  "building_orientation": 2,
+  "variants": []
+}

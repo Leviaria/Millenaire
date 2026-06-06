@@ -1,0 +1,227 @@
+{
+  "culture": "millenaire:inuits",
+  "building_id": "loneanishaman",
+  "category": "lone",
+  "is_town_hall": true,
+  "native_name": "Kashim",
+  "shop": "loneshaman",
+  "max_count": 0,
+  "male": [
+    "inuit_loneshaman"
+  ],
+  "female": [
+    "inuit_oldlady"
+  ],
+  "icon": "millenaire:inuit_carving",
+  "building_orientation": 0,
+  "starting_goods": [
+    {
+      "item": "millenaire:ulu",
+      "probability": 1.0,
+      "fixed": 5,
+      "random": 10
+    },
+    {
+      "item": "minecraft:coarse_dirt",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 3
+    },
+    {
+      "item": "millenaire:sod_spruce",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 8
+    },
+    {
+      "item": "millenaire:sod_birch",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 8
+    },
+    {
+      "item": "millenaire:furplate",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:furlegs",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 3
+    },
+    {
+      "item": "millenaire:inuittrident",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:inuitbow",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:ulu",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "minecraft:arrow",
+      "probability": 0.3,
+      "fixed": 8,
+      "random": 24
+    },
+    {
+      "item": "millenaire:inuitbearstew",
+      "probability": 2.0,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "millenaire:inuitmeatystew",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "millenaire:inuitpotatostew",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "millenaire:bearmeat_cooked",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "millenaire:bearmeat_raw",
+      "probability": 0.75,
+      "fixed": 4,
+      "random": 6
+    },
+    {
+      "item": "millenaire:wolfmeat_raw",
+      "probability": 0.75,
+      "fixed": 4,
+      "random": 6
+    },
+    {
+      "item": "millenaire:wolfmeat_cooked",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "minecraft:cod",
+      "probability": 0.75,
+      "fixed": 4,
+      "random": 6
+    },
+    {
+      "item": "minecraft:cooked_cod",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "millenaire:seafood_raw",
+      "probability": 0.75,
+      "fixed": 4,
+      "random": 6
+    },
+    {
+      "item": "millenaire:seafood_cooked",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "millenaire:inuit_carving",
+      "probability": 1.3,
+      "fixed": 5,
+      "random": 10
+    },
+    {
+      "item": "minecraft:bone_block",
+      "probability": 0.33,
+      "fixed": 2,
+      "random": 6
+    },
+    {
+      "item": "minecraft:cauldron",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:fire_pit",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "minecraft:bone",
+      "probability": 0.75,
+      "fixed": 8,
+      "random": 16
+    },
+    {
+      "item": "minecraft:white_dye",
+      "probability": 0.75,
+      "fixed": 12,
+      "random": 24
+    }
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 11,
+            "height": 7,
+            "depth": 12
+          },
+          "priority": 13
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 12
+          },
+          "infoTreeSpawns": [
+            {
+              "sapling": "pine"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 12
+          }
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 12
+          }
+        }
+      ]
+    }
+  ]
+}

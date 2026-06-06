@@ -1,0 +1,29 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "japaneseplot3",
+  "category": "player",
+  "native_name": "Eki Tochi",
+  "max_count": 0,
+  "icon": "fence_oak",
+  "building_orientation": 2,
+  "price": 4096,
+  "reputation": 4096,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 16,
+            "height": 2,
+            "depth": 16
+          },
+          "priority": 1000000,
+          "path_level": 2
+        }
+      ]
+    }
+  ]
+}

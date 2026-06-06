@@ -1,0 +1,90 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "dressmaker",
+  "category": "houses",
+  "native_name": "Módisros",
+  "shop": "dressmaker",
+  "male": [
+    "seamster_byzantine"
+  ],
+  "female": [
+    "seamstress_byzantine"
+  ],
+  "tags": [
+    "loom"
+  ],
+  "icon": "shears",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 22,
+            "height": 6,
+            "depth": 15
+          },
+          "priority_move_in": 20,
+          "infoSoils": [
+            {
+              "crop": "flower"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 22,
+            "height": 6,
+            "depth": 15
+          },
+          "priority": 200
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 22,
+            "height": 10,
+            "depth": 15
+          },
+          "priority": 200,
+          "path_level": 1,
+          "tags": [
+            "loom"
+          ],
+          "infoSoils": [
+            {
+              "crop": "flower"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 22,
+            "height": 11,
+            "depth": 15
+          },
+          "tags": [
+            "loom"
+          ]
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 22,
+            "height": 11,
+            "depth": 15
+          },
+          "tags": [
+            "loom"
+          ]
+        }
+      ]
+    }
+  ]
+}

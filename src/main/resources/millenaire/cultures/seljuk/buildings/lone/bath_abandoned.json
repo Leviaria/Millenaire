@@ -1,0 +1,26 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "bath_abandoned",
+  "category": "lone",
+  "is_town_hall": true,
+  "native_name": "Hamam",
+  "icon": "minecraft:bucket",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -2,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 21,
+            "height": 10,
+            "depth": 21
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "bath",
+  "category": "houses",
+  "native_name": "Sentou",
+  "max_count": 0,
+  "tags": [
+    "leisure"
+  ],
+  "icon": "minecraft:water_bucket",
+  "building_orientation": 2,
+  "far_from_tags": [
+    "leisure,30"
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -2,
+      "tags": [
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 27,
+            "height": 16,
+            "depth": 27
+          },
+          "priority": 400,
+          "path_level": 1
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 27,
+            "height": 16,
+            "depth": 27
+          },
+          "priority": 40
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 27,
+            "height": 16,
+            "depth": 27
+          },
+          "priority": 35
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 27,
+            "height": 16,
+            "depth": 27
+          },
+          "priority": 30
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 27,
+            "height": 16,
+            "depth": 27
+          },
+          "priority": 25,
+          "path_level": 2
+        },
+        {
+          "level": 5,
+          "footprint": {
+            "width": 27,
+            "height": 16,
+            "depth": 27
+          },
+          "priority": 20
+        },
+        {
+          "level": 6,
+          "footprint": {
+            "width": 27,
+            "height": 16,
+            "depth": 27
+          },
+          "priority": 15
+        }
+      ]
+    }
+  ]
+}

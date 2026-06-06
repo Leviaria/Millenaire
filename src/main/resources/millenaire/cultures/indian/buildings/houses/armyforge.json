@@ -1,0 +1,65 @@
+{
+  "culture": "millenaire:indian",
+  "building_id": "armyforge",
+  "converter_skip": true,
+  "category": "houses",
+  "native_name": "Sena Ka Bhati",
+  "shop": "armyforge",
+  "male": [
+    "armysmith"
+  ],
+  "female": [
+    "peasantwife"
+  ],
+  "tags": [
+    "armoury"
+  ],
+  "icon": "minecraft:iron_chestplate",
+  "area_to_clear": 4,
+  "building_orientation": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "armoury"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 6,
+            "depth": 10
+          },
+          "priority": 800,
+          "priority_move_in": 15
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 10,
+            "height": 6,
+            "depth": 10
+          }
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 10,
+            "height": 6,
+            "depth": 10
+          }
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 10,
+            "height": 7,
+            "depth": 10
+          }
+        }
+      ]
+    }
+  ]
+}

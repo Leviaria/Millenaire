@@ -1,0 +1,35 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "residence_a_priest",
+  "category": "marvel",
+  "is_sub_building": true,
+  "native_name": "Chambre du prêtre",
+  "max_count": 0,
+  "male": [
+    "marvelpriest"
+  ],
+  "tags": [
+    "autospawnvillagers"
+  ],
+  "icon": "minecraft:book",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "autospawnvillagers"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 26,
+            "height": 22,
+            "depth": 30
+          }
+        }
+      ]
+    }
+  ]
+}

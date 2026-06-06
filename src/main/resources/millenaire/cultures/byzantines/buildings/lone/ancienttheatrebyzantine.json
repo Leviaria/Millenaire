@@ -1,0 +1,24 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "ancienttheatrebyzantine",
+  "category": "lone",
+  "native_name": "Archaio Theatro",
+  "icon": "minecraft:stone",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 9,
+            "height": 4,
+            "depth": 9
+          }
+        }
+      ]
+    }
+  ]
+}

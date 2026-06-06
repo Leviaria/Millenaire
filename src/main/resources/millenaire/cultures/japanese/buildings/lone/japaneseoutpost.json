@@ -1,0 +1,58 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "japaneseoutpost",
+  "category": "lone",
+  "is_town_hall": true,
+  "native_name": "Zenshou",
+  "shop": "japaneseoutpost",
+  "male": [
+    "samurai",
+    "peasant",
+    "armysmith"
+  ],
+  "female": [
+    "womanservant"
+  ],
+  "tags": [
+    "paddy"
+  ],
+  "icon": "millenaire:japanese_tachi",
+  "building_orientation": 0,
+  "starting_goods": [
+    {
+      "item": "minecraft:iron_ingot",
+      "probability": 1.0,
+      "fixed": 8,
+      "random": 0
+    }
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -4,
+      "tags": [
+        "paddy"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 51,
+            "height": 19,
+            "depth": 53
+          },
+          "infoSoils": [
+            {
+              "crop": "rice"
+            }
+          ],
+          "infoTreeSpawns": [
+            {
+              "sapling": "oak"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

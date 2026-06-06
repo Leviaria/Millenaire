@@ -1,0 +1,66 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "brick",
+  "category": "houses",
+  "native_name": "Tuğla yapımı",
+  "max_count": 2,
+  "min_distance": 0.3,
+  "tags": [
+    "brickkiln",
+    "nopaths"
+  ],
+  "icon": "millenaire:mud_brick",
+  "building_orientation": 3,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "brickkiln",
+        "nopaths"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 14,
+            "height": 5,
+            "depth": 13
+          },
+          "priority": 500,
+          "path_width": 1
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 14,
+            "height": 5,
+            "depth": 13
+          },
+          "priority": 400,
+          "path_level": 1
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 14,
+            "height": 5,
+            "depth": 13
+          },
+          "path_level": 1
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 14,
+            "height": 5,
+            "depth": 13
+          },
+          "priority": 50,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

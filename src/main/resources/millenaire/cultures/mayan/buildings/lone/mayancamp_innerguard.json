@@ -1,0 +1,56 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "mayancamp_innerguard",
+  "category": "lone",
+  "is_sub_building": true,
+  "native_name": "Ajaw Cah",
+  "max_count": 0,
+  "male": [
+    "questkingwarrior",
+    "questkingwarrior"
+  ],
+  "icon": "millenaire:mayan_mace",
+  "building_orientation": 0,
+  "starting_goods": [
+    {
+      "item": "millenaire:denier",
+      "probability": 1.0,
+      "fixed": 8,
+      "random": 16
+    },
+    {
+      "item": "millenaire:masa",
+      "probability": 1.0,
+      "fixed": 4,
+      "random": 15
+    },
+    {
+      "item": "minecraft:bow",
+      "probability": 1.0,
+      "fixed": 1,
+      "random": 4
+    },
+    {
+      "item": "minecraft:arrow",
+      "probability": 1.0,
+      "fixed": 16,
+      "random": 32
+    }
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 30,
+            "height": 20,
+            "depth": 31
+          }
+        }
+      ]
+    }
+  ]
+}

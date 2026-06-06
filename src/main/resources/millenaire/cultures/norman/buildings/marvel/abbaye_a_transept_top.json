@@ -1,0 +1,201 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "abbaye_a_transept_top",
+  "category": "marvel",
+  "is_sub_building": true,
+  "native_name": "Transept sud",
+  "max_count": 0,
+  "tags": [
+    "scaffoldings",
+    "patrol",
+    "pilgrimsite"
+  ],
+  "icon": "chiseledstonebrick",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 48,
+            "height": 13,
+            "depth": 112
+          },
+          "priority": 650,
+          "tags": [
+            "scaffoldings"
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 48,
+            "height": 12,
+            "depth": 112
+          },
+          "priority": 600,
+          "tags": [
+            "scaffoldings"
+          ],
+          "parent_tags": [
+            "14"
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 48,
+            "height": 25,
+            "depth": 112
+          },
+          "priority": 550,
+          "tags": [
+            "scaffoldings"
+          ],
+          "parent_tags": [
+            "14"
+          ]
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 48,
+            "height": 24,
+            "depth": 112
+          },
+          "priority": 500,
+          "tags": [
+            "scaffoldings",
+            "patrol"
+          ],
+          "parent_tags": [
+            "14",
+            "34"
+          ],
+          "required_parent_tags": [
+            "level_2"
+          ]
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 48,
+            "height": 25,
+            "depth": 112
+          },
+          "priority": 450,
+          "tags": [
+            "scaffoldings",
+            "patrol"
+          ],
+          "parent_tags": [
+            "14",
+            "34"
+          ],
+          "required_parent_tags": [
+            "level_2"
+          ]
+        },
+        {
+          "level": 5,
+          "footprint": {
+            "width": 48,
+            "height": 29,
+            "depth": 112
+          },
+          "priority": 400,
+          "tags": [
+            "scaffoldings",
+            "patrol"
+          ],
+          "parent_tags": [
+            "14",
+            "34",
+            "54"
+          ],
+          "required_parent_tags": [
+            "level_2",
+            "level_3"
+          ]
+        },
+        {
+          "level": 6,
+          "footprint": {
+            "width": 48,
+            "height": 52,
+            "depth": 112
+          },
+          "priority": 350,
+          "tags": [
+            "scaffoldings",
+            "patrol"
+          ],
+          "parent_tags": [
+            "14",
+            "34",
+            "54"
+          ],
+          "required_parent_tags": [
+            "level_2",
+            "level_3"
+          ]
+        },
+        {
+          "level": 7,
+          "footprint": {
+            "width": 48,
+            "height": 52,
+            "depth": 112
+          },
+          "priority": 300,
+          "tags": [
+            "scaffoldings",
+            "patrol"
+          ],
+          "parent_tags": [
+            "14",
+            "34",
+            "54",
+            "74"
+          ],
+          "required_parent_tags": [
+            "level_2",
+            "level_3",
+            "level_4"
+          ]
+        },
+        {
+          "level": 8,
+          "footprint": {
+            "width": 48,
+            "height": 53,
+            "depth": 112
+          },
+          "priority": 250,
+          "tags": [
+            "scaffoldings",
+            "patrol",
+            "pilgrimsite"
+          ],
+          "parent_tags": [
+            "14",
+            "34",
+            "54",
+            "74",
+            "94",
+            "114"
+          ],
+          "required_parent_tags": [
+            "level_2",
+            "level_3",
+            "level_4",
+            "level_5"
+          ]
+        }
+      ]
+    }
+  ]
+}

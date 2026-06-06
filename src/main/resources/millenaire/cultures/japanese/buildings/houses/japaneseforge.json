@@ -1,0 +1,76 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "japaneseforge",
+  "category": "houses",
+  "native_name": "Tansetsu",
+  "shop": "forge",
+  "male": [
+    "smith"
+  ],
+  "female": [
+    "peasantwife"
+  ],
+  "tags": [
+    "forge"
+  ],
+  "icon": "minecraft:iron_ingot",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -2,
+      "tags": [
+        "forge"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 17,
+            "height": 7,
+            "depth": 14
+          },
+          "priority": 800,
+          "priority_move_in": 15
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 17,
+            "height": 7,
+            "depth": 14
+          },
+          "priority": 80
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 17,
+            "height": 7,
+            "depth": 14
+          },
+          "priority": 75,
+          "path_level": 1
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 17,
+            "height": 8,
+            "depth": 14
+          },
+          "priority": 70
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 17,
+            "height": 8,
+            "depth": 14
+          },
+          "priority": 65
+        }
+      ]
+    }
+  ]
+}

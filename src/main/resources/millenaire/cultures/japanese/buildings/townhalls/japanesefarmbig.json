@@ -1,0 +1,130 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "japanesefarmbig",
+  "category": "townhalls",
+  "is_town_hall": true,
+  "native_name": "Shuudannoujou",
+  "shop": "japanesetownhall",
+  "max_count": 0,
+  "male": [
+    "farmerchief"
+  ],
+  "female": [
+    "farmwife"
+  ],
+  "tags": [
+    "oven",
+    "leisure"
+  ],
+  "icon": "minecraft:wheat",
+  "building_orientation": 2,
+  "area_to_clear": 4,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -2,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 42,
+            "height": 11,
+            "depth": 30
+          },
+          "priority": 600,
+          "signs": "3,0,1,2,5,7,8,6,4",
+          "tags": [
+            "oven"
+          ],
+          "infoSoils": [
+            {
+              "crop": "rice"
+            },
+            {
+              "crop": "wheat"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 42,
+            "height": 11,
+            "depth": 30
+          },
+          "priority": 600,
+          "rebuild_path": true,
+          "tags": [
+            "oven",
+            "leisure"
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 42,
+            "height": 11,
+            "depth": 30
+          },
+          "priority": 580,
+          "tags": [
+            "oven",
+            "leisure"
+          ]
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 42,
+            "height": 11,
+            "depth": 30
+          },
+          "priority": 560,
+          "tags": [
+            "oven",
+            "leisure"
+          ]
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 42,
+            "height": 11,
+            "depth": 30
+          },
+          "priority": 540,
+          "tags": [
+            "oven",
+            "leisure"
+          ]
+        },
+        {
+          "level": 5,
+          "footprint": {
+            "width": 42,
+            "height": 11,
+            "depth": 30
+          },
+          "priority": 520,
+          "tags": [
+            "oven",
+            "leisure"
+          ]
+        },
+        {
+          "level": 6,
+          "footprint": {
+            "width": 42,
+            "height": 11,
+            "depth": 30
+          },
+          "priority": 500,
+          "tags": [
+            "oven",
+            "leisure"
+          ]
+        }
+      ]
+    }
+  ]
+}

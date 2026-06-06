@@ -1,0 +1,14 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "hotspringsinn_a_market",
+  "category": "lone",
+  "is_sub_building": true,
+  "native_name": "Onsenmachi",
+  "max_count": 0,
+  "tags": [
+    "market"
+  ],
+  "icon": "millenaire:purse",
+  "building_orientation": 0,
+  "variants": []
+}

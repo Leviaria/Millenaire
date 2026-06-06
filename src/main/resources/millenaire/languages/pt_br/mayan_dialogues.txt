@@ -1,0 +1,332 @@
+newchat;key:ahmunghanan,weigth:6;
+v1;0;Graças a Ah Mun e Ghanan, nossas colheitas são boas. Louvados sejam!
+v2;30;Vamos agradecê-los durante a oração.
+v1;80;O que podemos oferecer a eles?
+v2;120;Não seja tolo! Nosso sangue, claro!
+
+newchat;key:alchimist,weigth:4;
+v1;0;Enquanto explorava a floresta, encontrei um alquimista curioso.
+v2;30;Você também o viu? Ele é muito estranho mesmo.
+v1;60;Muito. Ele tinha uma lista de ingredientes esquisitos. Você faz ideia do que sejam "crânios de esqueleto atrofiado" ou "areia das almas"?
+v2;90;Não, mas esses nomes não me tranquilizam muito.
+v1;120;Exato! Acho que ele está tentando fazer a Pedra Filosofal.
+v2;150;Caro $targetfirstname, se você acredita em boatos, corre o risco de acreditar que a Terra é redonda.
+v1;180;Pode ser que você tenha razão.
+
+newchat;key:badweather,weigth:8;
+v1;0;Chac está zangado. O tempo está ruim.
+v2;40;Não estamos rezando o suficiente.
+
+newchat;key:bakery,notbuilding:mayanbakery,weigth:7;
+v1;0;Devíamos construir uma padaria. Assim abriríamos um negócio.
+v2;30;É verdade. Não podemos ficar só no pão caseiro.
+v1;60;Vamos falar com o chefe.
+
+newchat;key:become,v1:adult,v2:child,v2:male,rel:child,weigth:9;
+v1;0;O que você quer ser quando crescer?
+v2;30;Não sei, talvez um guerreiro, ou um mineiro... ou um agricultor...
+v1;60;Bem, você vai ter de decidir em breve.
+
+newchat;key:becomeadult,v1:child,v2:child,weigth:9;
+v1;0;Tenho medo de me tornar um adulto.
+v2;30;Por quê?
+v1;60;Ah, porque... Tem tanto trabalho para fazer e a gente não pode brincar...
+v2;90;Vai ser legal, você vai ver!
+v1;120;Não... Não quero, não quero, não quero!
+
+newchat;key:bestdad,v1:child,v2:child,weigth:8;
+v1;0;Meu pai é o melhor porque ele é lenhador!
+v2;30;Pfft! Madeira é inútil! O meu é melhor porque é mineiro!
+v1;60;Sem madeira, seu pai não serve para nada.
+v2;90;Ah é!? Quer apanhar?!
+v1;120;Para, a pedra é inútil, admita.
+v2;150;Sem pedra, seu pai estaria dormindo ao relento!
+
+newchat;key:bloodbis,v1:adult,v2:adult,weigth:2;
+v1;0;Vamos nos mutilar durante a próxima oração.
+v2;40;Eu já fiz. Você não?
+v1;80;P-p-prefiro guardar meu sangue.
+v2;120;E pronto, lá está você de novo! Sempre que parece decidido, muda de ideia!
+v1;160;Eu não quero!
+v2;200;Você se recusa a honrar nossos deuses?!
+
+newchat;key:byzantins,weigth:9;
+v1;0;Não suporto esses Bizantinos, eles se acham donos do mundo!
+v2;30;E você já viu as construções deles?
+v1;60;Sim, já vi. Muito estranhas.
+v2;90;Tijolos? Para quê!?
+v1;120;Eles até usam aquela coisa, o vidro, igual aos Normandos.
+v2;150;É verdade, mas eles parecem ser mais avançados do que os Hindus. Esses nem usam nada nas janelas.
+
+newchat;key:cacao,weigth:6;
+v1;0;O cacau é saudável e delicioso...
+v2;40;Saudável, sem dúvida! Mas delicioso, certamente que não! O Wah é bem melhor.
+v1;80;O cacau é a comida preferida dos deuses. Coma o que eles te oferecem.
+
+newchat;key:cacaoyer,weigth:7;
+v1;0;Tem poucos cacaueiros aqui, este lugar não é saudável.
+v2;40;Vamos plantar alguns.
+v1;80;Fala fácil! As sementes de cacau são caríssimas!
+v2;120;Ek Chuah vai nos ajudar.
+
+newchat;key:cereal,v2:vtype:mayan_farmer,weigth:9;
+v1;0;Vou tentar cultivar um pouco de arroz.
+v2;30;Arroz? O que é isso?
+v1;60;Uma planta que comprei dos Hindus. Eles dizem que é delicioso!
+v2;90;Posso provar?
+v1;120;Infelizmente, não. Tenho de plantar todos os grãos.
+v2;150;Isso não vai funcionar.
+
+newchat;key:chickenegg,weigth:5;
+v1;0;Não temos galinhas suficientes para sacrificar.
+v2;40;Acho que cruzamos com $name. Vamos comprar ovos dele.
+v1;90;Você tem razão, vamos fazer isso.
+
+newchat;key:dialogchildmother,v1:child,v2:adult,v2:female,rel:parent,weigth:10;
+v1;0;Mamãe! Posso ir brincar longe da aldeia?
+v2;30;Não, não quero que você se machuque.
+v1;60;Me machucar como? Não tem nada perigoso lá fora.
+v2;90;Escuta, tem criaturas perigosas lá fora...
+v1;120;Q-que tipo de criaturas, mamãe?
+v2;150;Criaturas horríveis, como os... Creepers.
+v1;180;C-c-creepers?
+v2;210;Sim, eles seguem você até em casa e explodem quando menos espera.
+
+newchat;key:dragonegg,v1:adult,v2:adult,weigth:5;
+v1;0;Vi um estranho ovo preto no deserto.
+v2;30;Sério? E como é que era?
+v1;60;Era grande e tinha manchas violetas. Muito grande.
+v2;90;Você andou bebendo álcool Normando de novo ou está brincando comigo?
+v1;120;Mas... É verdade! Eu juro!
+v2;150;Haha! Você acha mesmo que consegue me enganar assim?
+
+newchat;key:embauchement,v1:adult,v2:vtype:mayan_warrior,weigth:7;
+v1;0;Vou contratar você para me proteger em troca de 48 moedas por dia.
+v2;30;Hmmm. Depende da duração do contrato, $targetfirstname.
+v1;60;Seis dias. Meus cães não me protegem o suficiente.
+v2;90;Nesse caso, uma moeda de prata. Nada menos.
+v1;120;Isso é um roubo!
+v2;150;Nada disso, $targetfirstname. Estou colocando minha vida em risco para te proteger.
+
+newchat;key:endofworld,weigth:3;
+v1;0;Nossos xamãs e nossos astrólogos vislumbram algo.
+v2;40;Ah é? O quê?
+v1;80;Eles veem um acontecimento importante no ano 2012.
+v2;120;Você não acha que eles estão planejando um pouco longe demais?
+
+newchat;key:exchange,v1:adult,v2:adult,v1:male,v2:male,weigth:9;
+v1;0;Olá, $targetlastname. Nosso mercado está se mantendo?
+v2;30;Sim, sim. Como eu disse, tenho de tudo.
+v1;60;Sempre pontual! Gosto de fazer negócio com você.
+v2;90;Ki’imak óolal haah tin. Le túun... 32 chuun che' tumen 8 máaskab. ¡Péeka'an! q/ O prazer é meu. Bem... 32 troncos por 8 barras de ferro. Voilà!
+v1;120;Muito obrigado, meu caro. Tenha um ótimo dia.
+v2;150;Para você também, caro $targetlastname!
+
+newchat;key:friend,v1:vtype:mayan_miner,v2:adult,weigth:10;
+v1;0;Ah, meu amigo $targetfirstname! Como vai isso?
+v2;30;Olá, $targetfirstname! Fazendo o que se pode, para ser franco. O negócio está mau.
+v1;60;Você deixou de vender pedra para os Hindus?
+v2;90;Sim. Agora que os mineiros Japoneses independentes ofereceram seus serviços, eles não precisam mais de mim para nada.
+v1;120;Você tem de oferecer outro serviço qualquer a eles.
+v2;150;O que você sugere?
+
+newchat;key:gravity,weigth:7;
+v1;0;Os dias são muito mais curtos nestas terras.
+v2;30;Sim, e o chão parece flutuar às vezes.
+v1;60;Exceto o cascalho... e a areia.
+v2;90;Por que será?
+
+newchat;key:indians,weigth:8;
+v1;0;Os Hindus parecem ser muito mais pacíficos do que os Normandos, não é?
+v2;30;Sim, talvez devêssemos tentar nos aliar a eles.
+v1;60;Hmm... Sim, e depois juntos talvez conseguíssemos invadir os Normandos, ou até os Bizantinos.
+
+newchat;key:japanese,v1:adult,weigth:8;
+v1;0;Ei, $targetfirstname, olha aqui.
+v2;30;Que espada engraçada! E que arco engraçado! Onde você arranjou isso?
+v1;60;É um Arco Yumi e uma espada Tachi. Vieram da Forja Japonesa.
+v2;90;São tão bonitos e eficientes. Foram caros?
+v1;120;Bastante! Gastei duas moedas de prata só no arco!
+v2;150;Uau! É preciso economizar muito para comprar essas coisas.
+
+newchat;key:likemydad,v1:male,v2:child,v1:child,weigth:8;
+v1;0;Quero ser como o papai quando crescer!
+v2;30;Um fracote?
+v1;60;O quê? Não, ele não é fracote.
+
+newchat;key:mayanarchitecture,weigth:7;
+v1;0;A arquitetura Maia é a mais forte do mundo.
+v2;30;É graças à pedra que extraímos que estas belezas existem.
+v1;60;Pergunto-me quantas mais casas de pedra vamos construir?
+v2;90;Chéen k'iin a'al, amikoo./ Só o tempo dirá, amigo.
+
+newchat;key:mayangods,v1:adult,v2:adult,weigth:8;
+v1;0;A fé é nossa única arma nestas terras estranhas.
+v2;40;Dada a nossa situação, temos de castigar quem ofende nossos deuses.
+v1;80;Com certeza não podemos ofendê-los.
+
+newchat;key:miner,weigth:9;
+v1;0;Devíamos recrutar mais mineiros.
+v2;30;Ah sim! As rochas e os minérios são os melhores materiais que existem.
+v1;60;Concordo... mas somos poucos na nossa aldeia, temos de aumentar nosso número.
+v2;90;E não vamos pôr as crianças a trabalhar. Elas são muito novas.
+
+newchat;key:monotheisme,weigth:4;
+v1;0;Sério? $name é monoteísta?
+V2;35;Parece que ele não leva nossa religião a sério...
+v1;75;Vamos lá, ele não é tão tolo a ponto de não acreditar em nossos Deuses.
+
+newchat;key:monster,weigth:5;
+v1;0;Tem muitos monstros por aqui agora.
+v2;30;Com certeza os guardas conseguem nos proteger.
+v1;60;Meu medo é se alguma horda daquelas criaturas verdes explosivas se lembrar de nos atacar.
+v2;90;Não se preocupe. Temos engodos que podemos usar contra eles.
+v1;120;Tudo bem, em último caso temos o $name. Ele luta bem e poderia nos defender.
+v2;150;Acredito. Ele até nem é tão mau assim.
+
+newchat;key:normands,weigth:6;
+v1;0;Você já viu a cor da pele daqueles Normandos? Eles são tão pálidos!
+v2;30;Oh, sim! Nunca tinha visto uma cor dessas. É estranha.
+v1;60;Para mim foram amaldiçoados...
+v2;90;Não seja tolo. Eles são pessoas como todos nós.
+v1;120;Aposto que a culpa é do álcool, foi isso que os mudou. Com certeza nem sempre foram assim.
+v2;150;Algo me diz que você está errado.
+
+newchat;key:obsidian,v1:vtype:mayan_obsidiancrafter,weigth:8;
+v1;0;As ferramentas e as armas de obsidiana são as mais lustrosas.
+v2;30;Tão luxuosas, e ainda assim, qualquer um pode tê-las.
+v1;60;A maça é ótima para esmagar o inimigo.
+v2;90;Sério? Adoraria ver uma em ação.
+
+newchat;key:palace,v1:vtype:mayan_king-mayan_leader-mayan_chieftain,v2:adult,weigth:9;
+v1;0;A vida no meu maravilhoso palácio é um sossego.
+v2;30;E seu palácio é realmente maravilhoso, nosso líder!
+
+newchat;key:peasantdialog,v1:vtype:mayan_peasant,v2:vtype:mayan_peasant,weigth:10;
+v1;0;Tanto milho para cultivar, e tão pouco tempo...
+v2;30;Pois é, quem me dera que uma parte da colheita ficasse para nós.
+
+newchat;key:player,weigth:10;
+v1;0;Não é hábito recebermos muitos visitantes por aqui.
+v2;30;É verdade, temos aquele $name e umas quantas pessoas perdidas...
+v1;60;Por falar no $name, você não acha ele um pouco estranho e cansado ultimamente?
+v2;90;É verdade. Acho que ele devia descansar um pouco.
+
+newchat;key:playerorigins,weigth:10;
+v1;0;$name é uma pessoa muito estranha.
+v2;30;Mais estranha que os Normandos, até.
+v1;60;Mas de onde foi que ele veio?
+v2;90;Não tenho certeza, ele não parece ter vindo de nenhuma cultura.
+
+newchat;key:poktapok,weigth:7;
+v1;0;Adoro o Pok-ta-Pok!
+v2;40;Eu também! Tenho de admitir que é uma das poucas distrações que temos aqui.
+v1;80;É verdade. É chato... e perdi minha última bola!
+
+newchat;key:puja,weigth:6;
+v1;0;Você foi rezar?
+v2;35;Claro! Um verdadeiro maia tem de ir!
+v1;80;Haha! Claro! Que pergunta tola que eu fiz.
+
+newchat;key:pyramid,building:mayanpyramid,weigth:7;
+v1;0;Nossa pirâmide é a mais bonita e a mais bem construída.
+v2;30;É verdade. Já visitei outras aldeias. As delas são muito bonitas mas não tão elegantes quanto a nossa!
+v1;60;Nossa arquitetura é única e original.
+v2;90;Não vamos nos gabar demais. Não quero ser como aqueles Bizantinos vaidosos.
+v1;120;Ah sim, uhhh... Odeio eles. Como é que alguém pode ser tão pretensioso!
+
+newchat;key:rain,v1:female,v2:female,v1:hasspouse,v2:hasspouse,weigth:9;
+v1;0;Precisamos de chuva para o milho.
+v2;30;Quem me dera que chovesse.
+v1;60;Talvez se formos rezar, os Espíritos vão nos conceder chuva suficiente para fazer da colheita deste ano a melhor de todas.
+v2;90;Tudo bem, vamos assim que estivermos desocupadas.
+
+newchat;key:rebellion,v1:child,v2:child,rel:sibling,weigth:6;
+v1;0;A Mãe e o Pai são tão injustos! Obrigam a gente a arrumar o quarto sempre!
+v2;30;Verdade! Devíamos nos revoltar e exigir um tratamento melhor!
+v1;60;Vamos à luta! Começamos pela Mãe!
+
+newchat;key:reborn,weigth:7;
+v1;0;Que borboleta maravilhosa ali. Talvez seja nosso amigo, sacrificado há quatro anos?
+v2;40;Acho que ele seria mais um beija-flor!
+v1;80;Não seremos nós a saber.
+
+newchat;key:recolt,weigth:10;
+v1;0;A colheita deste ano vai ser enorme.
+v2;30;Sim, e nos queixar seria ridículo.
+v1;60;Pois é!
+
+newchat;key:rich,v1:female,v2:vtype:mayan_peasantwife,v1:vtype:mayan_peasantwife,weigth:8;
+v1;0;As Mulheres Ricas têm uma sorte, não precisam fazer nada.
+v2;30;Quem me dera ser tratada assim.
+v1;60;Eu sabia que devia ter casado com alguém com mais dinheiro.
+
+newchat;key:rule,v1:male,v2:male,v1:notvtype:mayan_king-mayan_leader-mayan_chieftain,v2:notvtype:mayan_king-mayan_leader-mayan_chieftain,weigth:9;
+v1;0;Um dia eu serei o líder desta aldeia.
+v2;30;Continue sonhando, porque eu vou ser antes de você.
+v1;60;Veremos... veremos.
+
+newchat;key:stone,weigth:10;
+v1;0;A pedra é o melhor material que existe.
+v2;30;E é ainda melhor depois de cozinhada! Viva a pedra!
+v1;60;Precisamos de obter mais! Vamos lá!
+
+newchat;key:tobewarrior,v1:vtype:mayan_warrior,v2:notvtype:mayan_warrior,weigth:9;
+v1;0;Tornar-me um Guerreiro foi a melhor decisão da minha vida.
+v2;30;Por quê?
+v1;60;Porque posso sair e ajudar a combater nossos inimigos, muito mais divertido do que cultivar milho.
+v2;90;Mas a minha vida é muito mais segura.
+v1;120;É verdade, mas eu gosto da aventura.
+
+newchat;key:village,weigth:8;
+v1;0;Acho que nossa aldeia está bonita.
+v2;30;Também acho. Está muito artística.
+v1;60;Tudo graças à pedra e à nossa mestria na arquitetura.
+
+newchat;key:wah,weigth:9;
+v1;0;Adoro comer wah.
+v2;30;Eu também! É a melhor coisa do mundo.
+
+newchat;key:wither,weigth:3;
+v1;0;Vi uma estranha criatura preta na floresta.
+v2;30;Sério? Me diz como era, estou curioso!
+v1;60;Bem, era uma espécie de esqueleto preto, com duas cabeças em vez de mãos e uma no pescoço, e tinha um olhar frio como o gelo...
+v2;90;Você está me dando arrepios.
+v1;120;Os Endermen estavam atacando ele.
+v2;150;Endermen? Essas coisas não existem, para mim você estava foi sonhando.
+
+newchat;key:woman,weigth:6,v1:adult,v2:adult,v1:female;
+v1;0;Está na hora de limpar a casa.
+v2;30;Mas você já fez isso ontem!
+v1;60;Ah, fazer o quê, não me deixam fazer mais nada por aqui.
+v2;90;Você está sempre se queixando!
+v1;120;E que tal, em vez de reclamar que eu me queixo, você tentar entender por que eu me queixo!
+
+newchat;key:xaire,weigth:3;
+v1;0;Xaire, $targetfirstname!
+v2;30;"Xaire? O que é isso de ""xaire""?"
+v1;70;Um bizantino me saudou desta forma.
+v2;110;Ora bolas. Você é maia. Vamos nos saudar na nossa língua.
+v1;150;Um verdadeiro maia deve ter conhecimentos em todas as áreas.
+v2;200;Concordo que é bom saber falar várias línguas, mas você não vai falar assim na aldeia!
+
+newchat;key:year,weigth:5;
+v1;0;Sabíamos antes de qualquer outro povo que um ano dura precisamente 365,2420 dias.
+v2;40;Somos bons em todas as áreas: matemática, arte, geografia...
+
+newchat;key:zombie,v2:vtype:warrior,v2:vtype:mayan_warrior,weigth:8;
+v1;0;O que a gente faz se uma horda de mortos-vivos nos invadir?
+v2;30;Não se preocupe, eu sou o melhor guerreiro destas terras.
+
+newchat;key:zombiepigmen,weigth:6;
+v1;0;Você viu a última tempestade?
+v2;30;Claro! Nossas colheitas adoraram a água, mas foi medonho.
+v1;60;Bem, eu estava na planície, e tinha um porco ao meu lado.
+v2;90;E?
+v1;120;Um raio acertou ele e... Ele se levantou e começou a andar...
+v2;150;Sério?! E como é que ele era?
+v1;180;Tinha um bolor verde... ou algo do gênero. E uma espada de ouro também.
+v2;210;Você atacou ele ou fugiu?
+v1;240;Estava desarmado. Mas ele não pareceu querer me fazer mal. Olhou para mim, virou a cara e foi embora sem se dar conta do que estava acontecendo.
+v2;270;Você devia ter usado fogo. E se ele atacar a aldeia?
+v1;300;O fogo não fez nada nele, o raio queimou ele e ele não sentiu nada.

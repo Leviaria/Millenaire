@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "millenaire:block/japanese_tiles_top",
+    "side": "millenaire:block/japanese_tiles_half_front"
+  }
+}

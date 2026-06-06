@@ -1,0 +1,35 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "well",
+  "category": "houses",
+  "native_name": "Ido",
+  "icon": "minecraft:water_bucket",
+  "building_orientation": 0,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -8,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 7,
+            "height": 13,
+            "depth": 7
+          },
+          "priority": 1000
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 7,
+            "height": 13,
+            "depth": 7
+          },
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

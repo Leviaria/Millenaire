@@ -1,0 +1,36 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "residence_a_vicar",
+  "category": "marvel",
+  "is_sub_building": true,
+  "native_name": "Chambre du vicaire",
+  "max_count": 0,
+  "male": [
+    "vicar"
+  ],
+  "tags": [
+    "autospawnvillagers"
+  ],
+  "icon": "minecraft:book",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "autospawnvillagers"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 26,
+            "height": 22,
+            "depth": 30
+          },
+          "priority": 300
+        }
+      ]
+    }
+  ]
+}

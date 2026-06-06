@@ -1,0 +1,29 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "playerhut",
+  "category": "player",
+  "native_name": "Mikrí Oikía",
+  "max_count": 0,
+  "icon": "millenaire:denier",
+  "building_orientation": 0,
+  "price": 640,
+  "reputation": 4096,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 7,
+            "height": 7,
+            "depth": 11
+          },
+          "priority": 1000000,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

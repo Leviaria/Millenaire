@@ -1,0 +1,39 @@
+{
+  "culture": "millenaire:indian",
+  "building_id": "palace_temple",
+  "category": "townhalls",
+  "is_sub_building": true,
+  "is_town_hall": false,
+  "native_name": "Mahal Ka Mandir",
+  "max_count": 0,
+  "tags": [
+    "praying",
+    "pujas",
+    "leisure"
+  ],
+  "icon": "millenaire:wall_indian_statue",
+  "building_orientation": 0,
+  "area_to_clear": 5,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "praying",
+        "pujas",
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 44,
+            "height": 9,
+            "depth": 32
+          },
+          "priority": 600
+        }
+      ]
+    }
+  ]
+}

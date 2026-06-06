@@ -1,0 +1,34 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "kitchen_a_ayran",
+  "category": "houses",
+  "is_sub_building": true,
+  "native_name": "Mutfak",
+  "max_count": 0,
+  "tags": [
+    "godrinkayran"
+  ],
+  "icon": "millenaire:ayran",
+  "building_orientation": 2,
+  "area_to_clear": 1,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "godrinkayran"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 16,
+            "height": 6,
+            "depth": 16
+          },
+          "priority": 1000
+        }
+      ]
+    }
+  ]
+}

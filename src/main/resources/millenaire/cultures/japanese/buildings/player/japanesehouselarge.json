@@ -1,0 +1,29 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "japanesehouselarge",
+  "category": "player",
+  "native_name": "Kai Ie",
+  "max_count": 0,
+  "icon": "millenaire:denier_or",
+  "building_orientation": 2,
+  "price": 32768,
+  "reputation": 32768,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 24,
+            "height": 12,
+            "depth": 30
+          },
+          "priority": 1000000,
+          "path_level": 2
+        }
+      ]
+    }
+  ]
+}

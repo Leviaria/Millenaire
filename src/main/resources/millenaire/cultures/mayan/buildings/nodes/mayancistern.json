@@ -1,0 +1,54 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "mayancistern",
+  "category": "nodes",
+  "native_name": "Pwes",
+  "tags": [
+    "pathnode",
+    "leisure"
+  ],
+  "icon": "minecraft:water_bucket",
+  "building_orientation": 2,
+  "far_from_tags": [
+    "pathnode,30"
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -8,
+      "tags": [
+        "pathnode",
+        "leisure"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 8,
+            "height": 10,
+            "depth": 8
+          },
+          "priority": 1000
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 8,
+            "height": 10,
+            "depth": 8
+          }
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 8,
+            "height": 10,
+            "depth": 8
+          },
+          "priority": 95,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

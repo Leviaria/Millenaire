@@ -1,0 +1,269 @@
+{
+  "culture": "millenaire:inuits",
+  "building_id": "lonelogcabin2",
+  "category": "lone",
+  "is_town_hall": true,
+  "native_name": "Qirriuq Tupiq",
+  "shop": "lonewoodworker",
+  "max_count": 0,
+  "male": [
+    "inuit_lonelumberman"
+  ],
+  "icon": "minecraft:birch_log",
+  "building_orientation": 0,
+  "starting_goods": [
+    {
+      "item": "millenaire:denier",
+      "probability": 1.0,
+      "fixed": 10,
+      "random": 42
+    },
+    {
+      "item": "millenaire:ulu",
+      "probability": 1.0,
+      "fixed": 5,
+      "random": 10
+    },
+    {
+      "item": "minecraft:coarse_dirt",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 3
+    },
+    {
+      "item": "millenaire:sod_spruce",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:furplate",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:wall_hide_hanging",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:sod_birch",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:inuittrident",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:inuitbow",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "minecraft:arrow",
+      "probability": 0.5,
+      "fixed": 10,
+      "random": 42
+    },
+    {
+      "item": "millenaire:inuitbearstew",
+      "probability": 2.0,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "millenaire:inuitmeatystew",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "millenaire:inuitpotatostew",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "millenaire:bearmeat_cooked",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "millenaire:bearmeat_raw",
+      "probability": 0.75,
+      "fixed": 4,
+      "random": 6
+    },
+    {
+      "item": "millenaire:wolfmeat_raw",
+      "probability": 0.75,
+      "fixed": 4,
+      "random": 6
+    },
+    {
+      "item": "millenaire:wolfmeat_cooked",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "minecraft:cod",
+      "probability": 0.75,
+      "fixed": 4,
+      "random": 6
+    },
+    {
+      "item": "minecraft:cooked_cod",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "millenaire:seafood_raw",
+      "probability": 0.75,
+      "fixed": 4,
+      "random": 6
+    },
+    {
+      "item": "millenaire:seafood_cooked",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "millenaire:inuit_carving",
+      "probability": 0.75,
+      "fixed": 2,
+      "random": 8
+    },
+    {
+      "item": "minecraft:bone_block",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "minecraft:cauldron",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:fire_pit",
+      "probability": 0.3,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:furhelmet",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "millenaire:furplate",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "millenaire:furlegs",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "millenaire:furboots",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "minecraft:leather_helmet",
+      "probability": 0.13,
+      "fixed": 1,
+      "random": 3
+    },
+    {
+      "item": "minecraft:leather_chestplate",
+      "probability": 0.13,
+      "fixed": 1,
+      "random": 4
+    },
+    {
+      "item": "minecraft:leather_leggings",
+      "probability": 0.13,
+      "fixed": 1,
+      "random": 3
+    },
+    {
+      "item": "minecraft:leather_boots",
+      "probability": 0.13,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "minecraft:wooden_sword",
+      "probability": 1.0,
+      "fixed": 1,
+      "random": 1
+    },
+    {
+      "item": "minecraft:wooden_shovel",
+      "probability": 0.75,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "minecraft:wooden_axe",
+      "probability": 0.5,
+      "fixed": 1,
+      "random": 2
+    },
+    {
+      "item": "minecraft:bone",
+      "probability": 2.0,
+      "fixed": 10,
+      "random": 42
+    },
+    {
+      "item": "minecraft:white_dye",
+      "probability": 2.0,
+      "fixed": 10,
+      "random": 42
+    }
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 12
+          },
+          "priority": 15,
+          "infoTreeSpawns": [
+            {
+              "sapling": "birch"
+            },
+            {
+              "sapling": "pine"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

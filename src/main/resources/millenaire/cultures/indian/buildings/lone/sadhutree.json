@@ -1,0 +1,33 @@
+{
+  "culture": "millenaire:indian",
+  "building_id": "sadhutree",
+  "category": "lone",
+  "native_name": "Sadhu Ke Peer",
+  "male": [
+    "sadhu"
+  ],
+  "tags": [
+    "despawnallmobs"
+  ],
+  "icon": "vishnu_amulet",
+  "building_orientation": 1,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -2,
+      "tags": [
+        "despawnallmobs"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 20,
+            "height": 31,
+            "depth": 20
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "culture": "millenaire:inuits",
+  "building_id": "offering1",
+  "category": "houses",
+  "native_name": "Tuniglaktubvik",
+  "female": [
+    "inuit_oldlady"
+  ],
+  "tags": [
+    "archives",
+    "nopaths"
+  ],
+  "icon": "sign",
+  "building_orientation": 0,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "tags": [
+        "archives",
+        "nopaths"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 11,
+            "height": 10,
+            "depth": 13
+          },
+          "ground_level": -8,
+          "priority": 300,
+          "path_level": 1,
+          "signs": "6,7,8,9,0,1,2,5,4,3,13,12,11,10,20,21,22,23,14,15,16,19,18,17,27,26,25,24,28,29,30,31,39,32,38,33,37,36,35,34,40,41,42,43,51,44,50,45,49,48,47,46,52,53,54,55,56,57,58,59,60"
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 11,
+            "height": 10,
+            "depth": 13
+          },
+          "ground_level": -7,
+          "priority": 40,
+          "path_level": 2
+        }
+      ]
+    }
+  ]
+}

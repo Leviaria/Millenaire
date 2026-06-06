@@ -1,0 +1,63 @@
+{
+  "culture": "millenaire:indian",
+  "building_id": "grove",
+  "converter_skip": true,
+  "category": "houses",
+  "native_name": "Kunja",
+  "min_distance": 0.6,
+  "tags": [
+    "grove",
+    "nopaths"
+  ],
+  "icon": "minecraft:acacia_sapling",
+  "random_brick_colours": {
+    "white": [
+      {
+        "color": "white",
+        "weight": 50
+      },
+      {
+        "color": "light_gray",
+        "weight": 30
+      }
+    ]
+  },
+  "building_orientation": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "tags": [
+        "grove",
+        "nopaths"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 15,
+            "height": 4,
+            "depth": 15
+          },
+          "ground_level": -1,
+          "priority": 1000,
+          "path_width": 1,
+          "infoTreeSpawns": [
+            {
+              "sapling": "acacia"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 15,
+            "height": 4,
+            "depth": 15
+          },
+          "ground_level": 0
+        }
+      ],
+      "building_orientation": 2
+    }
+  ]
+}

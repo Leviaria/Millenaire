@@ -1,0 +1,23 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "anomalythree",
+  "category": "lone",
+  "native_name": "Anomalie Trois",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 20,
+            "height": 12,
+            "depth": 30
+          }
+        }
+      ]
+    }
+  ]
+}

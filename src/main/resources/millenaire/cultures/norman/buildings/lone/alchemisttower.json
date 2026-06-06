@@ -1,0 +1,28 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "alchemisttower",
+  "category": "lone",
+  "native_name": "Tour de l'Alchimiste",
+  "male": [
+    "alchemist",
+    "alchemistassistant"
+  ],
+  "icon": "alchemistexplosive",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 12,
+            "height": 19,
+            "depth": 29
+          }
+        }
+      ]
+    }
+  ]
+}

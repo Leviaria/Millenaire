@@ -1,0 +1,81 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "ruinlonemine",
+  "category": "lone",
+  "is_town_hall": true,
+  "native_name": "Yıkık Mayın",
+  "icon": "minecraft:sand",
+  "building_orientation": 2,
+  "starting_goods": [
+    {
+      "item": "millenaire:denier",
+      "probability": 1.0,
+      "fixed": 20,
+      "random": 64
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "probability": 1.0,
+      "fixed": 8,
+      "random": 16
+    },
+    {
+      "item": "minecraft:iron_nugget",
+      "probability": 1.0,
+      "fixed": 8,
+      "random": 16
+    },
+    {
+      "item": "minecraft:iron_pickaxe",
+      "probability": 0.2,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "minecraft:iron_shovel",
+      "probability": 0.2,
+      "fixed": 1,
+      "random": 0
+    },
+    {
+      "item": "minecraft:cobblestone",
+      "probability": 1.0,
+      "fixed": 16,
+      "random": 64
+    },
+    {
+      "item": "millenaire:mud_brick",
+      "probability": 1.0,
+      "fixed": 16,
+      "random": 64
+    },
+    {
+      "item": "minecraft:stone",
+      "probability": 1.0,
+      "fixed": 16,
+      "random": 32
+    },
+    {
+      "item": "minecraft:coal",
+      "probability": 1.0,
+      "fixed": 16,
+      "random": 32
+    }
+  ],
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -4,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 13,
+            "height": 7,
+            "depth": 13
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "culture": "millenaire:inuits",
+  "building_id": "guesthouse",
+  "category": "houses",
+  "native_name": "Tuyubmiaq Tupiq",
+  "max_count": 0,
+  "male": [
+    "inuit_localmerchant"
+  ],
+  "tags": [
+    "inn"
+  ],
+  "icon": "millenaire:straw_bed",
+  "building_orientation": 0,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "inn"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 11,
+            "height": 6,
+            "depth": 9
+          },
+          "priority": 300,
+          "signs": "1,0"
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 11,
+            "height": 7,
+            "depth": 9
+          },
+          "priority": 80
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 11,
+            "height": 9,
+            "depth": 9
+          },
+          "priority": 30,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

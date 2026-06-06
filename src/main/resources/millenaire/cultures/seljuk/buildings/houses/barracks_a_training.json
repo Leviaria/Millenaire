@@ -1,0 +1,33 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "barracks_a_training",
+  "category": "houses",
+  "is_sub_building": true,
+  "native_name": "Devriye",
+  "max_count": 0,
+  "tags": [
+    "training"
+  ],
+  "icon": "millenaire:seljuk_scimitar",
+  "building_orientation": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "training"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 20,
+            "height": 2,
+            "depth": 20
+          },
+          "priority": 1000
+        }
+      ]
+    }
+  ]
+}

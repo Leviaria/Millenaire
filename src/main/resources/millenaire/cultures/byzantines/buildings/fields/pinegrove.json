@@ -1,0 +1,48 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "pinegrove",
+  "category": "fields",
+  "native_name": "Álsos Peukon",
+  "max_count": 0,
+  "min_distance": 0.6,
+  "tags": [
+    "grove"
+  ],
+  "icon": "minecraft:spruce_sapling",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "grove"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 20,
+            "height": 3,
+            "depth": 13
+          },
+          "infoTreeSpawns": [
+            {
+              "sapling": "pine"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 20,
+            "height": 3,
+            "depth": 13
+          },
+          "priority": 200,
+          "path_level": 2
+        }
+      ]
+    }
+  ]
+}

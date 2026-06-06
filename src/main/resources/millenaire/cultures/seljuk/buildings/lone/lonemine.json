@@ -1,0 +1,98 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "lonemine",
+  "category": "lone",
+  "is_town_hall": true,
+  "native_name": "Yanlız Mayın",
+  "shop": "lonemine",
+  "male": [
+    "turk_loneminer"
+  ],
+  "tags": [
+    "brickkiln",
+    "stonecrafter",
+    "ironmine"
+  ],
+  "icon": "minecraft:stone_pickaxe",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -8,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 13,
+            "height": 12,
+            "depth": 13
+          },
+          "tags": [
+            "brickkiln",
+            "stonecrafter"
+          ],
+          "infoSources": [
+            {
+              "type": "sand"
+            },
+            {
+              "type": "stone"
+            },
+            {
+              "type": "sandstone"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 13,
+            "height": 12,
+            "depth": 13
+          },
+          "priority": 2,
+          "tags": [
+            "brickkiln",
+            "stonecrafter",
+            "ironmine"
+          ],
+          "infoSources": [
+            {
+              "type": "stone"
+            },
+            {
+              "type": "sand"
+            },
+            {
+              "type": "sandstone"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 13,
+            "height": 12,
+            "depth": 13
+          },
+          "tags": [
+            "brickkiln",
+            "stonecrafter",
+            "ironmine"
+          ],
+          "infoSources": [
+            {
+              "type": "sand"
+            },
+            {
+              "type": "stone"
+            },
+            {
+              "type": "sandstone"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

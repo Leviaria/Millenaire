@@ -1,0 +1,28 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "mayanplayerlargehouse",
+  "category": "player",
+  "native_name": "Chak Muul",
+  "max_count": 0,
+  "icon": "millenaire:denier_argent",
+  "building_orientation": 1,
+  "price": 4096,
+  "reputation": 8192,
+  "variants": [
+    {
+      "variant": "a",
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 18,
+            "height": 15,
+            "depth": 18
+          },
+          "priority": 1000000,
+          "path_level": 1
+        }
+      ]
+    }
+  ]
+}

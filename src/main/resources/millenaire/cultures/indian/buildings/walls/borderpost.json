@@ -1,0 +1,34 @@
+{
+  "culture": "millenaire:indian",
+  "building_id": "borderpost",
+  "converter_skip": true,
+  "category": "walls",
+  "is_border_building": true,
+  "native_name": "Gaanv ka Kinaara",
+  "max_count": 0,
+  "tags": [
+    "borderpostsign"
+  ],
+  "icon": "minecraft:white_banner",
+  "area_to_clear": 1,
+  "building_orientation": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "borderpostsign"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 3,
+            "height": 4,
+            "depth": 2
+          }
+        }
+      ]
+    }
+  ]
+}

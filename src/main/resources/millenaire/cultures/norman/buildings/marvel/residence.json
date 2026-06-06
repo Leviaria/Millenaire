@@ -1,0 +1,41 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "residence",
+  "category": "marvel",
+  "native_name": "Palais épiscopal",
+  "max_count": 0,
+  "male": [
+    "bishop"
+  ],
+  "tags": [
+    "autospawnvillagers"
+  ],
+  "icon": "stonebrick",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "autospawnvillagers"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 26,
+            "height": 22,
+            "depth": 30
+          },
+          "priority": 1000,
+          "sub_buildings": [
+            "residence_a_orderoutpost",
+            "residence_a_priest",
+            "residence_a_vicar"
+          ],
+          "path_level": 2
+        }
+      ]
+    }
+  ]
+}

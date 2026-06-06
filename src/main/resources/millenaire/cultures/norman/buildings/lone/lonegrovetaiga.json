@@ -1,0 +1,37 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "lonegrovetaiga",
+  "category": "lone",
+  "native_name": "Bosquet Isolé",
+  "max_count": 0,
+  "tags": [
+    "grove"
+  ],
+  "icon": "minecraft:spruce_sapling",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "grove"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 10,
+            "height": 4,
+            "depth": 12
+          },
+          "path_width": 1,
+          "infoTreeSpawns": [
+            {
+              "sapling": "pine"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

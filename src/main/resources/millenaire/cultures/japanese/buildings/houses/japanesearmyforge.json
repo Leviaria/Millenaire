@@ -1,0 +1,94 @@
+{
+  "culture": "millenaire:japanese",
+  "building_id": "japanesearmyforge",
+  "category": "houses",
+  "native_name": "Tansetsu",
+  "shop": "armyforge",
+  "male": [
+    "armysmith"
+  ],
+  "female": [
+    "peasantwife"
+  ],
+  "tags": [
+    "armoury"
+  ],
+  "icon": "minecraft:iron_chestplate",
+  "building_orientation": 1,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "armoury"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 15,
+            "height": 8,
+            "depth": 16
+          },
+          "priority": 800,
+          "priority_move_in": 15
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 15,
+            "height": 8,
+            "depth": 16
+          },
+          "priority": 80
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 15,
+            "height": 8,
+            "depth": 16
+          },
+          "priority": 75
+        },
+        {
+          "level": 3,
+          "footprint": {
+            "width": 15,
+            "height": 8,
+            "depth": 16
+          },
+          "priority": 70
+        },
+        {
+          "level": 4,
+          "footprint": {
+            "width": 15,
+            "height": 10,
+            "depth": 16
+          },
+          "priority": 65,
+          "path_level": 1
+        },
+        {
+          "level": 5,
+          "footprint": {
+            "width": 15,
+            "height": 10,
+            "depth": 16
+          },
+          "priority": 60
+        },
+        {
+          "level": 6,
+          "footprint": {
+            "width": 15,
+            "height": 10,
+            "depth": 16
+          },
+          "priority": 55
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "culture": "millenaire:byzantines",
+  "building_id": "sandpit",
+  "category": "uninhabited",
+  "native_name": "Ntamári",
+  "max_count": 0,
+  "min_distance": 0.6,
+  "tags": [
+    "sandpit"
+  ],
+  "icon": "minecraft:bucket",
+  "building_orientation": 2,
+  "area_to_clear": 3,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -3,
+      "tags": [
+        "sandpit"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 18,
+            "height": 8,
+            "depth": 16
+          },
+          "path_width": 1,
+          "infoSources": [
+            {
+              "type": "gravel"
+            },
+            {
+              "type": "sand"
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "footprint": {
+            "width": 18,
+            "height": 8,
+            "depth": 16
+          },
+          "priority": 400,
+          "path_level": 2,
+          "infoSources": [
+            {
+              "type": "clay"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "footprint": {
+            "width": 18,
+            "height": 8,
+            "depth": 16
+          },
+          "priority": 200,
+          "infoSources": [
+            {
+              "type": "clay"
+            },
+            {
+              "type": "sand"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

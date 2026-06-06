@@ -1,0 +1,5 @@
+//*  Native sentences for the Byzantine culture (Greek, latin transliteration).
+//*
+
+villager.sellercoming=Erchomai amesos!
+villager.tradecomplete=Efcharisto poly, kales douleies!

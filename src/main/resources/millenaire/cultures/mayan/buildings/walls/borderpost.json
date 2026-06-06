@@ -1,0 +1,33 @@
+{
+  "culture": "millenaire:mayan",
+  "building_id": "borderpost",
+  "category": "walls",
+  "is_border_building": true,
+  "native_name": "Xuul",
+  "max_count": 0,
+  "tags": [
+    "borderpostsign"
+  ],
+  "icon": "minecraft:white_banner",
+  "building_orientation": 0,
+  "area_to_clear": 1,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "borderpostsign"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 3,
+            "height": 4,
+            "depth": 3
+          }
+        }
+      ]
+    }
+  ]
+}

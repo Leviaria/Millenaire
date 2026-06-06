@@ -1,0 +1,35 @@
+{
+  "culture": "millenaire:seljuk",
+  "building_id": "barrackssmall_a_patrol",
+  "category": "houses",
+  "is_sub_building": true,
+  "native_name": "Devriye",
+  "max_count": 0,
+  "tags": [
+    "training",
+    "patrol"
+  ],
+  "icon": "millenaire:seljuk_scimitar",
+  "building_orientation": 2,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "tags": [
+        "training",
+        "patrol"
+      ],
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 19,
+            "height": 2,
+            "depth": 19
+          },
+          "priority": 1000
+        }
+      ]
+    }
+  ]
+}

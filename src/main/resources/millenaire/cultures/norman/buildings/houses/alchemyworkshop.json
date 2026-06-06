@@ -1,0 +1,35 @@
+{
+  "culture": "millenaire:norman",
+  "building_id": "alchemyworkshop",
+  "category": "houses",
+  "native_name": "Atelier d'alchimie",
+  "shop": "alchemyworkshop",
+  "male": [
+    "alchemistapprentice"
+  ],
+  "icon": "minecraft:glass_bottle",
+  "building_orientation": 0,
+  "variants": [
+    {
+      "variant": "a",
+      "ground_level": -1,
+      "levels": [
+        {
+          "level": 0,
+          "footprint": {
+            "width": 12,
+            "height": 10,
+            "depth": 12
+          },
+          "priority": 800,
+          "path_level": 1,
+          "infoSoils": [
+            {
+              "crop": "netherwart"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
