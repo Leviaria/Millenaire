@@ -91,5 +91,5 @@ Check the [Issues](https://github.com/Leviaria/Millenaire/issues) tab for open b
 
 ## License
 
-This project is licensed under the **MIT License**.  
+This project is licensed under **GPL-3.0 license**.  
 It is a fork of [MoonCutter2B](https://github.com/MoonCutter2B)'s Millénaire port, which is itself based on the original Millénaire mod by Kinniken — both released under the MIT License.
