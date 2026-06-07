@@ -33,6 +33,7 @@ import org.millenaire.culture.VillagerType;
 import org.millenaire.entity.MillVillager;
 import org.millenaire.entity.VillagerAppearanceFactory;
 import org.millenaire.entity.VillagerSpawnFactory;
+import org.millenaire.village.VillagePetManager;
 import org.millenaire.item.ItemHelper;
 import org.millenaire.world.BuildingLocationFinder;
 import org.millenaire.world.BuildingPlacer;
@@ -970,16 +971,29 @@ public final class VillageGrowthManager {
          }
       }
 
+      MillVillager firstSpawned = null;
       for (String resident : planSet.maleResidents()) {
-         spawnOccupant(level, village, resident, building, sharedFamilyName);
+         MillVillager spawned = spawnOccupant(level, village, resident, building, sharedFamilyName);
+         if (firstSpawned == null) {
+            firstSpawned = spawned;
+         }
       }
 
       for (String resident : planSet.femaleResidents()) {
-         spawnOccupant(level, village, resident, building, sharedFamilyName);
+         MillVillager spawned = spawnOccupant(level, village, resident, building, sharedFamilyName);
+         if (firstSpawned == null) {
+            firstSpawned = spawned;
+         }
+      }
+
+      // Possibly spawn a pet for residential buildings
+      if (!planSet.maleResidents().isEmpty() || !planSet.femaleResidents().isEmpty()) {
+         VillagePetManager.trySpawnPetForBuilding(level, village, building, firstSpawned);
       }
    }
 
-   private static void spawnOccupant(
+   @Nullable
+   private static MillVillager spawnOccupant(
       ServerLevel level, Village village, @Nullable String villagerName, BuildingInstance building, @Nullable String sharedFamilyName
    ) {
       if (villagerName != null) {
@@ -999,8 +1013,10 @@ public final class VillageGrowthManager {
             String roleName = DisplayUtils.resolveRoleName(villagerTypeId);
             village.recordChronicleEvent(level, VillageEventType.VILLAGER_SPAWNED, villager.getFirstName() + " " + villager.getFamilyName(), roleName);
             LOGGER.info("[Millenaire] New villager: {}", villagerTypeId.getPath());
+            return villager;
          }
       }
+      return null;
    }
 
    private static boolean tryLaunchPendingProject(ServerLevel level, Village village) {
