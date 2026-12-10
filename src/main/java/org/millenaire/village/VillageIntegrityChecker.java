@@ -56,14 +56,16 @@ public final class VillageIntegrityChecker {
                   }
                }
 
-               ChunkPos chunkPos = new ChunkPos(checkPos);
-               if (level.hasChunk(chunkPos.x, chunkPos.z)) {
+               BlockPos lastKnownPos = record.getLastKnownPos();
+               boolean homeReady = isEntitiesLoadedAndTicking(level, checkPos);
+               boolean lastPosReady = lastKnownPos == null || isEntitiesLoadedAndTicking(level, lastKnownPos);
+               if (homeReady && lastPosReady) {
                   int count = village.getMissingCount(uuid) + 1;
                   village.putMissingCount(uuid, count);
-                  if (count >= 3) {
+                  if (count >= MISSING_THRESHOLD) {
                      toRespawn.add(uuid);
                   } else {
-                     LOGGER.debug("[Millénaire] Villageois {} manquant ({}/{})", new Object[]{FormatUtils.shortUuid(uuid), count, 3});
+                     LOGGER.debug("[Millénaire] Villageois {} manquant ({}/{})", new Object[]{FormatUtils.shortUuid(uuid), count, MISSING_THRESHOLD});
                   }
                }
             }
@@ -99,6 +101,10 @@ public final class VillageIntegrityChecker {
             BlockPos center = village.getCenter();
             int surfaceY = level.getHeight(Types.MOTION_BLOCKING_NO_LEAVES, center.getX(), center.getZ());
             spawnPos = new BlockPos(center.getX(), surfaceY, center.getZ());
+         }
+
+         if (!isEntitiesLoadedAndTicking(level, spawnPos)) {
+            return;
          }
 
          BuildingId homeBuildingId;
@@ -143,8 +149,13 @@ public final class VillageIntegrityChecker {
       }
    }
 
+   private static boolean isEntitiesLoadedAndTicking(ServerLevel level, BlockPos pos) {
+      return level.isPositionEntityTicking(pos) && level.areEntitiesLoaded(ChunkPos.asLong(pos));
+   }
+
    public static void cleanupOrphanedEntities(ServerLevel level, Village village) {
       Set<ChunkPos> loadedChunks = village.getLoadedChunks();
+      AABB scanArea;
       if (!loadedChunks.isEmpty()) {
          int minX = Integer.MAX_VALUE;
          int minZ = Integer.MAX_VALUE;
@@ -169,23 +180,31 @@ public final class VillageIntegrityChecker {
             }
          }
 
-         AABB scanArea = new AABB(minX, level.getMinBuildHeight(), minZ, maxX + 1, level.getMaxBuildHeight(), maxZ + 1);
-         int discarded = 0;
-
-         for (MillVillager entity : level.getEntitiesOfClass(MillVillager.class, scanArea)) {
-            if (entity.getVillageId() != null && entity.getVillageId().equals(village.getId()) && village.getVillagerRecord(entity.getUUID()) == null) {
-               LOGGER.warn(
-                  "[Millenaire] Discarding orphaned villager {} ({}) in village {}",
-                  new Object[]{FormatUtils.shortUuid(entity.getUUID()), entity.getVillagerTypeId(), village.getVillageName()}
-               );
-               entity.discard();
-               discarded++;
-            }
+         scanArea = new AABB(minX, level.getMinBuildHeight(), minZ, maxX + 1, level.getMaxBuildHeight(), maxZ + 1);
+      } else {
+         if (!isEntitiesLoadedAndTicking(level, village.getCenter())) {
+            return;
          }
 
-         if (discarded > 0) {
-            LOGGER.info("[Millenaire] Cleaned up {} orphaned entities in village {}", discarded, village.getVillageName());
+         AABB bounds = village.computeBounds().inflate(16.0);
+         scanArea = new AABB(bounds.minX, level.getMinBuildHeight(), bounds.minZ, bounds.maxX, level.getMaxBuildHeight(), bounds.maxZ);
+      }
+
+      int discarded = 0;
+
+      for (MillVillager entity : level.getEntitiesOfClass(MillVillager.class, scanArea)) {
+         if (entity.getVillageId() != null && entity.getVillageId().equals(village.getId()) && village.getVillagerRecord(entity.getUUID()) == null) {
+            LOGGER.warn(
+               "[Millenaire] Discarding orphaned villager {} ({}) in village {}",
+               new Object[]{FormatUtils.shortUuid(entity.getUUID()), entity.getVillagerTypeId(), village.getVillageName()}
+            );
+            entity.discard();
+            discarded++;
          }
+      }
+
+      if (discarded > 0) {
+         LOGGER.info("[Millenaire] Cleaned up {} orphaned entities in village {}", discarded, village.getVillageName());
       }
    }
 }
